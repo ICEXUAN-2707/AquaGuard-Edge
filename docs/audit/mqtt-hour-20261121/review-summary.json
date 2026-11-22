@@ -1,0 +1,32 @@
+{
+  "scope": "same-host MQTT simulation; failed reliability run",
+  "revision": "0f943b5101be9ec4bfe321d44f9aafa4d741b75a",
+  "execution_status": "FAILED",
+  "normal_seconds": 3600.0,
+  "samples": 720,
+  "http_status_counts": {
+    "200": 584,
+    "503": 136
+  },
+  "sampled_http_200_ratio": 0.8111111111111111,
+  "observation_budget_status": "SATISFIED",
+  "business_assertion_status": "VIOLATED",
+  "completed_phases": [
+    "startup"
+  ],
+  "unexecuted_fault_phases": [
+    "publisher_stop",
+    "resume_duplicate",
+    "edge_restart",
+    "new_boot",
+    "shutdown"
+  ],
+  "cleanup_confirmed": true,
+  "exit_checks_ok": true,
+  "power_request_restored": true,
+  "source_error": "ValueError: overlapping history at spikes/SP-03-features/src/continuous.py:47",
+  "root_cause_confirmed": false,
+  "acceptance_passed": false,
+  "long_run_acceptance": false,
+  "note": "200 ratio is sampled API availability, not per-message success or exact wall-time uptime. Startup coverage is not the normal-phase failure reason. No automatic rerun."
+}
