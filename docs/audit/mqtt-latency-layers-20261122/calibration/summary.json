@@ -1,0 +1,374 @@
+{
+  "status": "COMPLETE",
+  "messages": 90,
+  "matched": 90,
+  "missing": [],
+  "stats": {
+    "publish_to_send_begin": {
+      "n": 90,
+      "p50_ms": 0.42749999556690454,
+      "p95_ms": 20.889299921691418,
+      "max_ms": 21.333099924959242,
+      "negative_values": 0
+    },
+    "publish_to_queue_begin": {
+      "n": 90,
+      "p50_ms": 0.09270000737160444,
+      "p95_ms": 0.15269999857991934,
+      "max_ms": 0.17559994012117386,
+      "negative_values": 0
+    },
+    "queue_to_send_begin": {
+      "n": 90,
+      "p50_ms": 0.3296999493613839,
+      "p95_ms": 20.8105999045074,
+      "max_ms": 21.21349994558841,
+      "negative_values": 0
+    },
+    "send_call": {
+      "n": 90,
+      "p50_ms": 0.1239500124938786,
+      "p95_ms": 0.23509992752224207,
+      "max_ms": 0.26649993378669024,
+      "negative_values": 0
+    },
+    "send_return_to_first_recv": {
+      "n": 90,
+      "p50_ms": 0.278750027064234,
+      "p95_ms": 0.4735999973490834,
+      "max_ms": 0.682300073094666,
+      "negative_values": 0
+    },
+    "recv_assembly": {
+      "n": 90,
+      "p50_ms": 0.03170000854879618,
+      "p95_ms": 0.050200033001601696,
+      "max_ms": 0.12209999840706587,
+      "negative_values": 0
+    },
+    "recv_to_dispatch": {
+      "n": 90,
+      "p50_ms": 0.11494994396343827,
+      "p95_ms": 0.1925000688061118,
+      "max_ms": 0.2601000014692545,
+      "negative_values": 0
+    },
+    "dispatch_to_callback": {
+      "n": 90,
+      "p50_ms": 0.027250032871961594,
+      "p95_ms": 0.05700008478015661,
+      "max_ms": 20.66270005889237,
+      "negative_values": 0
+    },
+    "publish_to_callback": {
+      "n": 90,
+      "p50_ms": 1.0098000057041645,
+      "p95_ms": 21.682200022041798,
+      "max_ms": 22.6120000006631,
+      "negative_values": 0
+    },
+    "callback_duration": {
+      "n": 90,
+      "p50_ms": 0.09725004201754928,
+      "p95_ms": 0.17289991956204176,
+      "max_ms": 0.21799991372972727,
+      "negative_values": 0
+    },
+    "send_return_to_broker_in": {
+      "n": 90,
+      "p50_ms": 0.08154992247000337,
+      "p95_ms": 0.18464995082467794,
+      "max_ms": 0.25705003645271063,
+      "negative_values": 4
+    },
+    "broker_in_to_out": {
+      "n": 90,
+      "p50_ms": 0.027449976187199354,
+      "p95_ms": 0.041800085455179214,
+      "max_ms": 0.045199994929134846,
+      "negative_values": 0
+    },
+    "broker_out_to_first_recv": {
+      "n": 90,
+      "p50_ms": 0.16330007929354906,
+      "p95_ms": 0.2737500471994281,
+      "max_ms": 0.3804500447586179,
+      "negative_values": 0
+    }
+  },
+  "outliers_over_10ms": [
+    {
+      "observation_id": "1210bf8b09115821f578697e160dc2d33c76a42265dcfe0124be33bb7a0c1603",
+      "sensor_type": "flow",
+      "seq": 0,
+      "seconds": {
+        "publish_to_send_begin": 0.020996699924580753,
+        "publish_to_queue_begin": 0.00010169995948672295,
+        "queue_to_send_begin": 0.02089499996509403,
+        "send_call": 0.00012930005323141813,
+        "send_return_to_first_recv": 0.00031409994699060917,
+        "recv_assembly": 3.5100034438073635e-05,
+        "recv_to_dispatch": 0.00017909996677190065,
+        "dispatch_to_callback": 3.8800062611699104e-05,
+        "publish_to_callback": 0.021693099988624454,
+        "callback_duration": 0.00011749996338039637,
+        "send_return_to_broker_in": 0.00010124989785254002,
+        "broker_in_to_out": 3.900006413459778e-05,
+        "broker_out_to_first_recv": 0.00017384998500347137
+      },
+      "previous_callback_end_before_publish_seconds": null
+    },
+    {
+      "observation_id": "fa00552a2104355bc76063f60b4c8b6ca3e3e2b5b8f6facc599e3ad7250f15d5",
+      "sensor_type": "water",
+      "seq": 0,
+      "seconds": {
+        "publish_to_send_begin": 0.021333099924959242,
+        "publish_to_queue_begin": 0.00011959997937083244,
+        "queue_to_send_begin": 0.02121349994558841,
+        "send_call": 0.00019649998284876347,
+        "send_return_to_first_recv": 0.000682300073094666,
+        "recv_assembly": 6.7099928855896e-05,
+        "recv_to_dispatch": 0.0002601000014692545,
+        "dispatch_to_callback": 7.290008943527937e-05,
+        "publish_to_callback": 0.0226120000006631,
+        "callback_duration": 0.00020979996770620346,
+        "send_return_to_broker_in": 0.00025705003645271063,
+        "broker_in_to_out": 4.47999918833375e-05,
+        "broker_out_to_first_recv": 0.0003804500447586179
+      },
+      "previous_callback_end_before_publish_seconds": 0.03668320004362613
+    },
+    {
+      "observation_id": "b8faa40fcd5db960bb3bf418fb154d110bd54103c95a350e0b0d326e7fb08af6",
+      "sensor_type": "presence",
+      "seq": 0,
+      "seconds": {
+        "publish_to_send_begin": 0.020922499941661954,
+        "publish_to_queue_begin": 8.979998528957367e-05,
+        "queue_to_send_begin": 0.02083269995637238,
+        "send_call": 0.00011370005086064339,
+        "send_return_to_first_recv": 0.0005024999845772982,
+        "recv_assembly": 3.6499928683042526e-05,
+        "recv_to_dispatch": 0.00012980005703866482,
+        "dispatch_to_callback": 3.290001768618822e-05,
+        "publish_to_callback": 0.02173789998050779,
+        "callback_duration": 0.0001425999216735363,
+        "send_return_to_broker_in": 0.00019014987628906965,
+        "broker_in_to_out": 2.5799963623285294e-05,
+        "broker_out_to_first_recv": 0.0002865501446649432
+      },
+      "previous_callback_end_before_publish_seconds": 0.03420570003800094
+    },
+    {
+      "observation_id": "ac2d70ad5f1d7b7bbb37c8a05f191527ad12e1403e23e7bd3425f52eed882ad4",
+      "sensor_type": "flow",
+      "seq": 10,
+      "seconds": {
+        "publish_to_send_begin": 0.0003727999283000827,
+        "publish_to_queue_begin": 8.349993731826544e-05,
+        "queue_to_send_begin": 0.00028929999098181725,
+        "send_call": 0.00011960009578615427,
+        "send_return_to_first_recv": 0.00034559995401650667,
+        "recv_assembly": 2.629996743053198e-05,
+        "recv_to_dispatch": 0.00010900001507252455,
+        "dispatch_to_callback": 0.020617600064724684,
+        "publish_to_callback": 0.021590900025330484,
+        "callback_duration": 0.00014939997345209122,
+        "send_return_to_broker_in": 0.00017934991046786308,
+        "broker_in_to_out": 2.489995677024126e-05,
+        "broker_out_to_first_recv": 0.00014135008677840233
+      },
+      "previous_callback_end_before_publish_seconds": 0.03214310004841536
+    },
+    {
+      "observation_id": "feba338fa4e4e5a7aa7e0f8d3be2316091edebd86e23b897d1cc05afd6b8b50b",
+      "sensor_type": "water",
+      "seq": 10,
+      "seconds": {
+        "publish_to_send_begin": 0.0003996000159531832,
+        "publish_to_queue_begin": 9.860005229711533e-05,
+        "queue_to_send_begin": 0.00030099996365606785,
+        "send_call": 0.00013099994976073503,
+        "send_return_to_first_recv": 0.0002741001080721617,
+        "recv_assembly": 4.9699912779033184e-05,
+        "recv_to_dispatch": 0.0001650999765843153,
+        "dispatch_to_callback": 0.02066270005889237,
+        "publish_to_callback": 0.021682200022041798,
+        "callback_duration": 0.0001962999813258648,
+        "send_return_to_broker_in": 6.564997602254152e-05,
+        "broker_in_to_out": 2.7399975806474686e-05,
+        "broker_out_to_first_recv": 0.00018105015624314547
+      },
+      "previous_callback_end_before_publish_seconds": 0.010850599966943264
+    },
+    {
+      "observation_id": "e400dee150afe58a4fb8b1e4e04ff396542df862ad4f300d9b51ef2784f1b9e1",
+      "sensor_type": "presence",
+      "seq": 10,
+      "seconds": {
+        "publish_to_send_begin": 0.0004964999388903379,
+        "publish_to_queue_begin": 0.00011659995652735233,
+        "queue_to_send_begin": 0.0003798999823629856,
+        "send_call": 7.890001870691776e-05,
+        "send_return_to_first_recv": 0.00034190004225820303,
+        "recv_assembly": 4.429998807609081e-05,
+        "recv_to_dispatch": 0.00017140002455562353,
+        "dispatch_to_callback": 0.02065530000254512,
+        "publish_to_callback": 0.02178830001503229,
+        "callback_duration": 0.0001813999842852354,
+        "send_return_to_broker_in": 9.104993660002947e-05,
+        "broker_in_to_out": 3.320001997053623e-05,
+        "broker_out_to_first_recv": 0.00021765008568763733
+      },
+      "previous_callback_end_before_publish_seconds": 0.011010600021108985
+    },
+    {
+      "observation_id": "44f5a3b7c1fe58d9c7271694cf919aac84d8ced9c8231a2fbcc38b3a78f16517",
+      "sensor_type": "flow",
+      "seq": 20,
+      "seconds": {
+        "publish_to_send_begin": 0.02105640002992004,
+        "publish_to_queue_begin": 0.00010810000821948051,
+        "queue_to_send_begin": 0.02094830002170056,
+        "send_call": 0.00014030002057552338,
+        "send_return_to_first_recv": 0.000229199999012053,
+        "recv_assembly": 3.130000550299883e-05,
+        "recv_to_dispatch": 0.00011329993139952421,
+        "dispatch_to_callback": 3.1100003980100155e-05,
+        "publish_to_callback": 0.02160159999039024,
+        "callback_duration": 9.450002107769251e-05,
+        "send_return_to_broker_in": 7.274991367012262e-05,
+        "broker_in_to_out": 2.8399983420968056e-05,
+        "broker_out_to_first_recv": 0.00012805010192096233
+      },
+      "previous_callback_end_before_publish_seconds": 0.031730699934996665
+    },
+    {
+      "observation_id": "c311a52434733dc670d626bb170c3cec82357b07b8263a2cdbce6124bd5ba30c",
+      "sensor_type": "water",
+      "seq": 20,
+      "seconds": {
+        "publish_to_send_begin": 0.02084320003632456,
+        "publish_to_queue_begin": 8.310005068778992e-05,
+        "queue_to_send_begin": 0.02076009998563677,
+        "send_call": 0.00012590002734214067,
+        "send_return_to_first_recv": 0.00030690000858157873,
+        "recv_assembly": 3.330002073198557e-05,
+        "recv_to_dispatch": 0.00010999990627169609,
+        "dispatch_to_callback": 2.5400076992809772e-05,
+        "publish_to_callback": 0.02144470007624477,
+        "callback_duration": 7.90000194683671e-05,
+        "send_return_to_broker_in": 9.724998380988836e-05,
+        "broker_in_to_out": 2.6499968953430653e-05,
+        "broker_out_to_first_recv": 0.00018315005581825972
+      },
+      "previous_callback_end_before_publish_seconds": 0.03217849996872246
+    },
+    {
+      "observation_id": "cc70d13a7ae9e18da62ed20f310db03af69e5aa8d62311ac998bc0cc5d8257cd",
+      "sensor_type": "presence",
+      "seq": 20,
+      "seconds": {
+        "publish_to_send_begin": 0.020889299921691418,
+        "publish_to_queue_begin": 7.870001718401909e-05,
+        "queue_to_send_begin": 0.0208105999045074,
+        "send_call": 7.700000423938036e-05,
+        "send_return_to_first_recv": 0.00031180004589259624,
+        "recv_assembly": 3.9599952287971973e-05,
+        "recv_to_dispatch": 0.0001281000440940261,
+        "dispatch_to_callback": 2.729997504502535e-05,
+        "publish_to_callback": 0.021473099943250418,
+        "callback_duration": 0.0001246000174432993,
+        "send_return_to_broker_in": 8.415000047534704e-05,
+        "broker_in_to_out": 2.9699993319809437e-05,
+        "broker_out_to_first_recv": 0.00019795005209743977
+      },
+      "previous_callback_end_before_publish_seconds": 0.03202879999298602
+    }
+  ],
+  "scope": "same-host endpoints; send-return-to-first-recv is broker + OS + receiving-thread scheduling, not pure network or broker time",
+  "injections": [
+    {
+      "kind": "injection",
+      "role": "publish",
+      "native_thread": 47520,
+      "observation_id": "1210bf8b09115821f578697e160dc2d33c76a42265dcfe0124be33bb7a0c1603",
+      "layer": "before_queue",
+      "begin": 907602.2836727,
+      "end": 907602.3042177
+    },
+    {
+      "kind": "injection",
+      "role": "publish",
+      "native_thread": 47520,
+      "observation_id": "fa00552a2104355bc76063f60b4c8b6ca3e3e2b5b8f6facc599e3ad7250f15d5",
+      "layer": "before_queue",
+      "begin": 907602.3421803,
+      "end": 907602.3627545
+    },
+    {
+      "kind": "injection",
+      "role": "publish",
+      "native_thread": 47520,
+      "observation_id": "b8faa40fcd5db960bb3bf418fb154d110bd54103c95a350e0b0d326e7fb08af6",
+      "layer": "before_queue",
+      "begin": 907602.39924,
+      "end": 907602.419638
+    },
+    {
+      "kind": "injection",
+      "role": "publish",
+      "native_thread": 47520,
+      "observation_id": "44f5a3b7c1fe58d9c7271694cf919aac84d8ced9c8231a2fbcc38b3a78f16517",
+      "layer": "before_queue",
+      "begin": 907604.3435001,
+      "end": 907604.3640582
+    },
+    {
+      "kind": "injection",
+      "role": "publish",
+      "native_thread": 47520,
+      "observation_id": "c311a52434733dc670d626bb170c3cec82357b07b8263a2cdbce6124bd5ba30c",
+      "layer": "before_queue",
+      "begin": 907604.3973302,
+      "end": 907604.4177397
+    },
+    {
+      "kind": "injection",
+      "role": "publish",
+      "native_thread": 47520,
+      "observation_id": "cc70d13a7ae9e18da62ed20f310db03af69e5aa8d62311ac998bc0cc5d8257cd",
+      "layer": "before_queue",
+      "begin": 907604.450877,
+      "end": 907604.4712843
+    },
+    {
+      "kind": "injection",
+      "role": "subscribe",
+      "native_thread": 40288,
+      "observation_id": "ac2d70ad5f1d7b7bbb37c8a05f191527ad12e1403e23e7bd3425f52eed882ad4",
+      "layer": "dispatch_before_callback",
+      "begin": 907603.3492617,
+      "end": 907603.3698289
+    },
+    {
+      "kind": "injection",
+      "role": "subscribe",
+      "native_thread": 40288,
+      "observation_id": "feba338fa4e4e5a7aa7e0f8d3be2316091edebd86e23b897d1cc05afd6b8b50b",
+      "layer": "dispatch_before_callback",
+      "begin": 907603.3820346,
+      "end": 907603.4025133
+    },
+    {
+      "kind": "injection",
+      "role": "subscribe",
+      "native_thread": 40288,
+      "observation_id": "e400dee150afe58a4fb8b1e4e04ff396542df862ad4f300d9b51ef2784f1b9e1",
+      "layer": "dispatch_before_callback",
+      "begin": 907603.4149151,
+      "end": 907603.4355097
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "callback_mode": "noop",
+  "prefill_rows": 0,
+  "messages": 600,
+  "interval": 0.01,
+  "queue_hold_ms": 0.0,
+  "dispatch_hold_ms": 0.0,
+  "broker_sha256": "daa688dbc3685890999084da72f98ea0fae9557f7544a2cb96b44ef46563f2a2",
+  "cli_sha256": "424db935f51d64e668b44b069caafdafbb6eda21963d1895b472387b39d674dd",
+  "probe_sha256": "7fd6f78bf8c645a2fbe05c1fcedd50c4fc9199552d5f0ff3a49a4648e6a3b082",
+  "paho_version": "2.1.0",
+  "paho_client_sha256": "5a3f0f73b344541828586a90f79a6beecb8e4396d8b81064bc2920c1a853618a",
+  "broker_plugin_sha256": "1f4cde5333388a60206bf8dc1ed2ac7bbba23606340b18540b6fde5f79131caf",
+  "power_request": {
+    "requested": true,
+    "restored": true,
+    "previous_state": 2147483648,
+    "scope": "thread lifetime; no display or persistent power-plan change"
+  },
+  "children": [
+    {
+      "name": "broker",
+      "pid": 21940,
+      "exit_code": 1
+    },
+    {
+      "name": "subscriber",
+      "pid": 48752,
+      "exit_code": 0
+    },
+    {
+      "name": "publisher",
+      "pid": 33988,
+      "exit_code": 0
+    }
+  ],
+  "product_acceptance": false
+}

@@ -1,0 +1,80 @@
+{
+  "status": "COMPLETE",
+  "messages": 120,
+  "matched": 120,
+  "missing": [],
+  "stats": {
+    "publish_to_send_begin": {
+      "n": 120,
+      "p50_ms": 0.395549985114485,
+      "p95_ms": 0.6177999312058091,
+      "max_ms": 1.0559000074863434,
+      "negative_values": 0
+    },
+    "publish_to_queue_begin": {
+      "n": 120,
+      "p50_ms": 0.08909997995942831,
+      "p95_ms": 0.14699995517730713,
+      "max_ms": 0.24829991161823273,
+      "negative_values": 0
+    },
+    "queue_to_send_begin": {
+      "n": 120,
+      "p50_ms": 0.30590000096708536,
+      "p95_ms": 0.49189990386366844,
+      "max_ms": 0.84910006262362,
+      "negative_values": 0
+    },
+    "send_call": {
+      "n": 120,
+      "p50_ms": 0.12034998508170247,
+      "p95_ms": 0.22869999520480633,
+      "max_ms": 0.37889997474849224,
+      "negative_values": 0
+    },
+    "send_return_to_first_recv": {
+      "n": 120,
+      "p50_ms": 0.2671000547707081,
+      "p95_ms": 0.43120002374053,
+      "max_ms": 0.5074000218883157,
+      "negative_values": 0
+    },
+    "recv_assembly": {
+      "n": 120,
+      "p50_ms": 0.03200001083314419,
+      "p95_ms": 0.05789997521787882,
+      "max_ms": 0.17070001922547817,
+      "negative_values": 0
+    },
+    "recv_to_dispatch": {
+      "n": 120,
+      "p50_ms": 0.11695001740008593,
+      "p95_ms": 0.19360007718205452,
+      "max_ms": 0.25939999613910913,
+      "negative_values": 0
+    },
+    "dispatch_to_callback": {
+      "n": 120,
+      "p50_ms": 0.047550012823194265,
+      "p95_ms": 0.07510010618716478,
+      "max_ms": 0.18269999418407679,
+      "negative_values": 0
+    },
+    "publish_to_callback": {
+      "n": 120,
+      "p50_ms": 0.9919499862007797,
+      "p95_ms": 1.56439992133528,
+      "max_ms": 1.900399918667972,
+      "negative_values": 0
+    },
+    "callback_duration": {
+      "n": 120,
+      "p50_ms": 118.87140001635998,
+      "p95_ms": 156.4170999918133,
+      "max_ms": 179.5337999938056,
+      "negative_values": 0
+    }
+  },
+  "outliers_over_10ms": [],
+  "scope": "same-host endpoints; send-return-to-first-recv is broker + OS + receiving-thread scheduling, not pure network or broker time"
+}

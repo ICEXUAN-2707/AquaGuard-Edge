@@ -1,0 +1,14 @@
+{
+  "command": "gcc -shared -O2 -Wall -Wextra -I <mosquitto/devel> scripts/mqtt_route_probe.c <mosquitto/devel/mosquitto_broker.lib> -o .local/mqtt_route_probe.dll",
+  "compiler": "gcc (Rev5, Built by MSYS2 project) 16.1.0",
+  "source_sha256": "d1e51c8e33614cf61a18cefa458df61945b8e3a6c9d9d8c65e2df4d9659d9534",
+  "dll_sha256": "1f4cde5333388a60206bf8dc1ed2ac7bbba23606340b18540b6fde5f79131caf",
+  "sdk_sha256": {
+    "mosquitto/broker.h": "9f327c0bb88a74b7946136ac1b9a90cdddde981113efcaf13385f541ebb1bc7e",
+    "mosquitto/broker_plugin.h": "f168f17e6e860378ae7e8e1413b05b58e7da47cbf3814533d8fe1a013ccaa988",
+    "mosquitto_broker.lib": "7f1923f599a1eef908e24675391d4a47254325ec9e92cb81875f71e9c57f8edb"
+  },
+  "preliminary_issue": "SDK umbrella header imports unbundled cJSON; broker/plugin-only includes used, no dependency installation",
+  "admin_process": false,
+  "kernel_capture_performed": false
+}

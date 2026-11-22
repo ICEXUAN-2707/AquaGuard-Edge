@@ -1,0 +1,47 @@
+{
+  "samples": [
+    {
+      "seq": 956,
+      "observation_id": "8bdb329739c8432a7ae3cb75f7de8b68a66e7e14f0579f6a0f6ce3888f835c30",
+      "publish_to_ingress_ms": 16.339800087735057,
+      "previous_ack_finished_before_publish_ms": 300.24099990259856,
+      "previous_core_callback_ms": 35.43680009897798
+    },
+    {
+      "seq": 1375,
+      "observation_id": "fd49e36722a4b18c125cf76211f79bb755024aa39c40d199587a310f52a7b683",
+      "publish_to_ingress_ms": 13.32870009355247,
+      "previous_ack_finished_before_publish_ms": 290.759600000456,
+      "previous_core_callback_ms": 45.859299949370325
+    },
+    {
+      "seq": 1484,
+      "observation_id": "543e9e570008853fa60c3fc87291950f2a014db91cfed96d7b4146718e686d29",
+      "publish_to_ingress_ms": 18.587199971079826,
+      "previous_ack_finished_before_publish_ms": 283.3444999996573,
+      "previous_core_callback_ms": 51.9587000599131
+    },
+    {
+      "seq": 2280,
+      "observation_id": "e9a67c55f1c9e3439dc72a4aa771baaad6621b76e715f3572acade034f910557",
+      "publish_to_ingress_ms": 13.639500015415251,
+      "previous_ack_finished_before_publish_ms": 247.21010006032884,
+      "previous_core_callback_ms": 89.08830001018941
+    },
+    {
+      "seq": 3532,
+      "observation_id": "6cd87305f20978146a0a77589dda7992879839c5ace367108175c33f2d4009fc",
+      "publish_to_ingress_ms": 17.32920005451888,
+      "previous_ack_finished_before_publish_ms": 214.11989990156144,
+      "previous_core_callback_ms": 118.68880002293736
+    }
+  ],
+  "unobserved_historical_boundaries": [
+    "publisher actual socket send",
+    "broker IN/OUT high-resolution stamps",
+    "kernel TCP arrival",
+    "subscriber socket read",
+    "full previous callback tail"
+  ],
+  "scope": "same historical run; unavailable timestamps not reconstructed from new experiments"
+}

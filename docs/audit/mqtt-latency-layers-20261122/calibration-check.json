@@ -1,0 +1,8 @@
+{
+  "status": "CORRECTLY_LOCALIZED",
+  "counts": {
+    "before_queue": 6,
+    "dispatch_before_callback": 3
+  },
+  "scope": "injected positive controls, not historical natural delays"
+}

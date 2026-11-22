@@ -1,0 +1,545 @@
+[
+  {
+    "case": "exploratory-noop",
+    "messages": 120,
+    "matched": 120,
+    "outliers": 0,
+    "injected_messages": 0,
+    "stats": {
+      "publish_to_send_begin": {
+        "n": 120,
+        "p50_ms": 0.4078000201843679,
+        "p95_ms": 0.6862001027911901,
+        "max_ms": 0.7495000027120113,
+        "negative_values": 0
+      },
+      "publish_to_queue_begin": {
+        "n": 120,
+        "p50_ms": 0.08829997386783361,
+        "p95_ms": 0.16030005645006895,
+        "max_ms": 0.28739997651427984,
+        "negative_values": 0
+      },
+      "queue_to_send_begin": {
+        "n": 120,
+        "p50_ms": 0.3181000938639045,
+        "p95_ms": 0.5007999716326594,
+        "max_ms": 0.6130000110715628,
+        "negative_values": 0
+      },
+      "send_call": {
+        "n": 120,
+        "p50_ms": 0.12099999003112316,
+        "p95_ms": 0.20189990755170584,
+        "max_ms": 0.25479996111243963,
+        "negative_values": 0
+      },
+      "send_return_to_first_recv": {
+        "n": 120,
+        "p50_ms": 0.24025002494454384,
+        "p95_ms": 0.41370000690221786,
+        "max_ms": 0.4616000223904848,
+        "negative_values": 0
+      },
+      "recv_assembly": {
+        "n": 120,
+        "p50_ms": 0.031800009310245514,
+        "p95_ms": 0.048200017772614956,
+        "max_ms": 0.18149998504668474,
+        "negative_values": 0
+      },
+      "recv_to_dispatch": {
+        "n": 120,
+        "p50_ms": 0.11389993596822023,
+        "p95_ms": 0.1751999370753765,
+        "max_ms": 0.20809995476156473,
+        "negative_values": 0
+      },
+      "dispatch_to_callback": {
+        "n": 120,
+        "p50_ms": 0.026200024876743555,
+        "p95_ms": 0.04069996066391468,
+        "max_ms": 0.05659996531903744,
+        "negative_values": 0
+      },
+      "publish_to_callback": {
+        "n": 120,
+        "p50_ms": 0.9436500258743763,
+        "p95_ms": 1.344999996945262,
+        "max_ms": 1.6935999738052487,
+        "negative_values": 0
+      },
+      "callback_duration": {
+        "n": 120,
+        "p50_ms": 0.09390001650899649,
+        "p95_ms": 0.1900000497698784,
+        "max_ms": 0.4547999706119299,
+        "negative_values": 0
+      }
+    },
+    "instrument_revision_matches_final": false
+  },
+  {
+    "case": "exploratory-storage-empty",
+    "messages": 120,
+    "matched": 120,
+    "outliers": 0,
+    "injected_messages": 0,
+    "stats": {
+      "publish_to_send_begin": {
+        "n": 120,
+        "p50_ms": 0.40784996235743165,
+        "p95_ms": 0.677199917845428,
+        "max_ms": 0.7737000705674291,
+        "negative_values": 0
+      },
+      "publish_to_queue_begin": {
+        "n": 120,
+        "p50_ms": 0.08899997919797897,
+        "p95_ms": 0.1545000122860074,
+        "max_ms": 0.28689997270703316,
+        "negative_values": 0
+      },
+      "queue_to_send_begin": {
+        "n": 120,
+        "p50_ms": 0.31910004327073693,
+        "p95_ms": 0.5279000615701079,
+        "max_ms": 0.6851000944152474,
+        "negative_values": 0
+      },
+      "send_call": {
+        "n": 120,
+        "p50_ms": 0.12430001515895128,
+        "p95_ms": 0.23539992980659008,
+        "max_ms": 0.5212000105530024,
+        "negative_values": 0
+      },
+      "send_return_to_first_recv": {
+        "n": 120,
+        "p50_ms": 0.24765002308413386,
+        "p95_ms": 0.43839996214956045,
+        "max_ms": 3.507699933834374,
+        "negative_values": 1
+      },
+      "recv_assembly": {
+        "n": 120,
+        "p50_ms": 0.03215001197531819,
+        "p95_ms": 0.055699958465993404,
+        "max_ms": 0.44869992416352034,
+        "negative_values": 0
+      },
+      "recv_to_dispatch": {
+        "n": 120,
+        "p50_ms": 0.11790002463385463,
+        "p95_ms": 0.20290003158152103,
+        "max_ms": 0.32029999420046806,
+        "negative_values": 0
+      },
+      "dispatch_to_callback": {
+        "n": 120,
+        "p50_ms": 0.047850015107542276,
+        "p95_ms": 0.07690000347793102,
+        "max_ms": 0.12919993605464697,
+        "negative_values": 0
+      },
+      "publish_to_callback": {
+        "n": 120,
+        "p50_ms": 0.9803499560803175,
+        "p95_ms": 1.591100008226931,
+        "max_ms": 4.392000031657517,
+        "negative_values": 0
+      },
+      "callback_duration": {
+        "n": 120,
+        "p50_ms": 10.43220004066825,
+        "p95_ms": 14.631500001996756,
+        "max_ms": 37.89629996754229,
+        "negative_values": 0
+      }
+    },
+    "instrument_revision_matches_final": false
+  },
+  {
+    "case": "exploratory-storage-prefill",
+    "messages": 120,
+    "matched": 120,
+    "outliers": 0,
+    "injected_messages": 0,
+    "stats": {
+      "publish_to_send_begin": {
+        "n": 120,
+        "p50_ms": 0.395549985114485,
+        "p95_ms": 0.6177999312058091,
+        "max_ms": 1.0559000074863434,
+        "negative_values": 0
+      },
+      "publish_to_queue_begin": {
+        "n": 120,
+        "p50_ms": 0.08909997995942831,
+        "p95_ms": 0.14699995517730713,
+        "max_ms": 0.24829991161823273,
+        "negative_values": 0
+      },
+      "queue_to_send_begin": {
+        "n": 120,
+        "p50_ms": 0.30590000096708536,
+        "p95_ms": 0.49189990386366844,
+        "max_ms": 0.84910006262362,
+        "negative_values": 0
+      },
+      "send_call": {
+        "n": 120,
+        "p50_ms": 0.12034998508170247,
+        "p95_ms": 0.22869999520480633,
+        "max_ms": 0.37889997474849224,
+        "negative_values": 0
+      },
+      "send_return_to_first_recv": {
+        "n": 120,
+        "p50_ms": 0.2671000547707081,
+        "p95_ms": 0.43120002374053,
+        "max_ms": 0.5074000218883157,
+        "negative_values": 0
+      },
+      "recv_assembly": {
+        "n": 120,
+        "p50_ms": 0.03200001083314419,
+        "p95_ms": 0.05789997521787882,
+        "max_ms": 0.17070001922547817,
+        "negative_values": 0
+      },
+      "recv_to_dispatch": {
+        "n": 120,
+        "p50_ms": 0.11695001740008593,
+        "p95_ms": 0.19360007718205452,
+        "max_ms": 0.25939999613910913,
+        "negative_values": 0
+      },
+      "dispatch_to_callback": {
+        "n": 120,
+        "p50_ms": 0.047550012823194265,
+        "p95_ms": 0.07510010618716478,
+        "max_ms": 0.18269999418407679,
+        "negative_values": 0
+      },
+      "publish_to_callback": {
+        "n": 120,
+        "p50_ms": 0.9919499862007797,
+        "p95_ms": 1.56439992133528,
+        "max_ms": 1.900399918667972,
+        "negative_values": 0
+      },
+      "callback_duration": {
+        "n": 120,
+        "p50_ms": 118.87140001635998,
+        "p95_ms": 156.4170999918133,
+        "max_ms": 179.5337999938056,
+        "negative_values": 0
+      }
+    },
+    "instrument_revision_matches_final": false
+  },
+  {
+    "case": "native-paced-storage",
+    "messages": 120,
+    "matched": 120,
+    "outliers": 0,
+    "injected_messages": 0,
+    "stats": {
+      "publish_to_send_begin": {
+        "n": 120,
+        "p50_ms": 0.43620006181299686,
+        "p95_ms": 0.705599901266396,
+        "max_ms": 0.8267000084742904,
+        "negative_values": 0
+      },
+      "publish_to_queue_begin": {
+        "n": 120,
+        "p50_ms": 0.09144999785348773,
+        "p95_ms": 0.14600006397813559,
+        "max_ms": 0.23370003327727318,
+        "negative_values": 0
+      },
+      "queue_to_send_begin": {
+        "n": 120,
+        "p50_ms": 0.3399999113753438,
+        "p95_ms": 0.5766000831499696,
+        "max_ms": 0.6698999786749482,
+        "negative_values": 0
+      },
+      "send_call": {
+        "n": 120,
+        "p50_ms": 0.12114999117329717,
+        "p95_ms": 0.1996000064536929,
+        "max_ms": 0.38380001205950975,
+        "negative_values": 0
+      },
+      "send_return_to_first_recv": {
+        "n": 120,
+        "p50_ms": 0.3015500260517001,
+        "p95_ms": 0.5143999587744474,
+        "max_ms": 0.671899993903935,
+        "negative_values": 0
+      },
+      "recv_assembly": {
+        "n": 120,
+        "p50_ms": 0.03469991497695446,
+        "p95_ms": 0.06210000719875097,
+        "max_ms": 0.08479994721710682,
+        "negative_values": 0
+      },
+      "recv_to_dispatch": {
+        "n": 120,
+        "p50_ms": 0.12265000259503722,
+        "p95_ms": 0.1973999897018075,
+        "max_ms": 0.2774999011307955,
+        "negative_values": 0
+      },
+      "dispatch_to_callback": {
+        "n": 120,
+        "p50_ms": 0.049449969083070755,
+        "p95_ms": 0.07730000652372837,
+        "max_ms": 0.125400023534894,
+        "negative_values": 0
+      },
+      "publish_to_callback": {
+        "n": 120,
+        "p50_ms": 1.0331000667065382,
+        "p95_ms": 1.6377000138163567,
+        "max_ms": 1.905099954456091,
+        "negative_values": 0
+      },
+      "callback_duration": {
+        "n": 120,
+        "p50_ms": 120.93659996753559,
+        "p95_ms": 160.20480007864535,
+        "max_ms": 216.69659996405244,
+        "negative_values": 0
+      },
+      "send_return_to_broker_in": {
+        "n": 120,
+        "p50_ms": 0.08254998829215765,
+        "p95_ms": 0.1828500535339117,
+        "max_ms": 0.2621500752866268,
+        "negative_values": 3
+      },
+      "broker_in_to_out": {
+        "n": 120,
+        "p50_ms": 0.027499976567924023,
+        "p95_ms": 0.043199979700148106,
+        "max_ms": 0.04579999949783087,
+        "negative_values": 0
+      },
+      "broker_out_to_first_recv": {
+        "n": 120,
+        "p50_ms": 0.1775999553501606,
+        "p95_ms": 0.2950499765574932,
+        "max_ms": 0.45105000026524067,
+        "negative_values": 0
+      }
+    },
+    "instrument_revision_matches_final": true
+  },
+  {
+    "case": "native-dense-noop",
+    "messages": 600,
+    "matched": 600,
+    "outliers": 0,
+    "injected_messages": 0,
+    "stats": {
+      "publish_to_send_begin": {
+        "n": 600,
+        "p50_ms": 0.4104999825358391,
+        "p95_ms": 0.6376000819727778,
+        "max_ms": 1.106700045056641,
+        "negative_values": 0
+      },
+      "publish_to_queue_begin": {
+        "n": 600,
+        "p50_ms": 0.09290000889450312,
+        "p95_ms": 0.13990001752972603,
+        "max_ms": 0.40440005250275135,
+        "negative_values": 0
+      },
+      "queue_to_send_begin": {
+        "n": 600,
+        "p50_ms": 0.3177500911988318,
+        "p95_ms": 0.4996000789105892,
+        "max_ms": 0.9339000098407269,
+        "negative_values": 0
+      },
+      "send_call": {
+        "n": 600,
+        "p50_ms": 0.11670001549646258,
+        "p95_ms": 0.20780006889253855,
+        "max_ms": 0.5878000520169735,
+        "negative_values": 0
+      },
+      "send_return_to_first_recv": {
+        "n": 600,
+        "p50_ms": 0.2738499897532165,
+        "p95_ms": 0.49249990843236446,
+        "max_ms": 0.8735000155866146,
+        "negative_values": 0
+      },
+      "recv_assembly": {
+        "n": 600,
+        "p50_ms": 0.03285001730546355,
+        "p95_ms": 0.056299963034689426,
+        "max_ms": 0.19679998513311148,
+        "negative_values": 0
+      },
+      "recv_to_dispatch": {
+        "n": 600,
+        "p50_ms": 0.12250000145286322,
+        "p95_ms": 0.1970999874174595,
+        "max_ms": 0.44299999717622995,
+        "negative_values": 0
+      },
+      "dispatch_to_callback": {
+        "n": 600,
+        "p50_ms": 0.028799986466765404,
+        "p95_ms": 0.04499999340623617,
+        "max_ms": 0.1993000041693449,
+        "negative_values": 0
+      },
+      "publish_to_callback": {
+        "n": 600,
+        "p50_ms": 0.9953000117093325,
+        "p95_ms": 1.5159000176936388,
+        "max_ms": 2.15999991632998,
+        "negative_values": 0
+      },
+      "callback_duration": {
+        "n": 600,
+        "p50_ms": 0.10070001007989049,
+        "p95_ms": 0.17300003673881292,
+        "max_ms": 0.5053000058978796,
+        "negative_values": 0
+      },
+      "send_return_to_broker_in": {
+        "n": 600,
+        "p50_ms": 0.08089991752058268,
+        "p95_ms": 0.186449964530766,
+        "max_ms": 0.35624997690320015,
+        "negative_values": 8
+      },
+      "broker_in_to_out": {
+        "n": 600,
+        "p50_ms": 0.028800044674426317,
+        "p95_ms": 0.04229997284710407,
+        "max_ms": 0.0996000599116087,
+        "negative_values": 0
+      },
+      "broker_out_to_first_recv": {
+        "n": 600,
+        "p50_ms": 0.1624500728212297,
+        "p95_ms": 0.2933500800281763,
+        "max_ms": 0.7567499997094274,
+        "negative_values": 0
+      }
+    },
+    "instrument_revision_matches_final": true
+  },
+  {
+    "case": "calibration",
+    "messages": 90,
+    "matched": 90,
+    "outliers": 9,
+    "injected_messages": 9,
+    "stats": {
+      "publish_to_send_begin": {
+        "n": 90,
+        "p50_ms": 0.42749999556690454,
+        "p95_ms": 20.889299921691418,
+        "max_ms": 21.333099924959242,
+        "negative_values": 0
+      },
+      "publish_to_queue_begin": {
+        "n": 90,
+        "p50_ms": 0.09270000737160444,
+        "p95_ms": 0.15269999857991934,
+        "max_ms": 0.17559994012117386,
+        "negative_values": 0
+      },
+      "queue_to_send_begin": {
+        "n": 90,
+        "p50_ms": 0.3296999493613839,
+        "p95_ms": 20.8105999045074,
+        "max_ms": 21.21349994558841,
+        "negative_values": 0
+      },
+      "send_call": {
+        "n": 90,
+        "p50_ms": 0.1239500124938786,
+        "p95_ms": 0.23509992752224207,
+        "max_ms": 0.26649993378669024,
+        "negative_values": 0
+      },
+      "send_return_to_first_recv": {
+        "n": 90,
+        "p50_ms": 0.278750027064234,
+        "p95_ms": 0.4735999973490834,
+        "max_ms": 0.682300073094666,
+        "negative_values": 0
+      },
+      "recv_assembly": {
+        "n": 90,
+        "p50_ms": 0.03170000854879618,
+        "p95_ms": 0.050200033001601696,
+        "max_ms": 0.12209999840706587,
+        "negative_values": 0
+      },
+      "recv_to_dispatch": {
+        "n": 90,
+        "p50_ms": 0.11494994396343827,
+        "p95_ms": 0.1925000688061118,
+        "max_ms": 0.2601000014692545,
+        "negative_values": 0
+      },
+      "dispatch_to_callback": {
+        "n": 90,
+        "p50_ms": 0.027250032871961594,
+        "p95_ms": 0.05700008478015661,
+        "max_ms": 20.66270005889237,
+        "negative_values": 0
+      },
+      "publish_to_callback": {
+        "n": 90,
+        "p50_ms": 1.0098000057041645,
+        "p95_ms": 21.682200022041798,
+        "max_ms": 22.6120000006631,
+        "negative_values": 0
+      },
+      "callback_duration": {
+        "n": 90,
+        "p50_ms": 0.09725004201754928,
+        "p95_ms": 0.17289991956204176,
+        "max_ms": 0.21799991372972727,
+        "negative_values": 0
+      },
+      "send_return_to_broker_in": {
+        "n": 90,
+        "p50_ms": 0.08154992247000337,
+        "p95_ms": 0.18464995082467794,
+        "max_ms": 0.25705003645271063,
+        "negative_values": 4
+      },
+      "broker_in_to_out": {
+        "n": 90,
+        "p50_ms": 0.027449976187199354,
+        "p95_ms": 0.041800085455179214,
+        "max_ms": 0.045199994929134846,
+        "negative_values": 0
+      },
+      "broker_out_to_first_recv": {
+        "n": 90,
+        "p50_ms": 0.16330007929354906,
+        "p95_ms": 0.2737500471994281,
+        "max_ms": 0.3804500447586179,
+        "negative_values": 0
+      }
+    },
+    "instrument_revision_matches_final": true
+  }
+]
