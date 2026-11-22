@@ -32,6 +32,8 @@ class JournalRuntime(Simulation):
         if not self.journal.is_file() or self.journal == Path(path).resolve():
             raise ValueError('separate existing MQTT journal required')
         super().__init__(path, checkpoints, start, trial='mqtt-trial', initialize_trial=False)
+        from mqtt_temporal import FlowTimeAudit
+        self.flow_time_audit=FlowTimeAudit(self.water,self.journal)
         with self.water.connection() as db:
             db.execute('CREATE TABLE IF NOT EXISTS mqtt_consumer (singleton INTEGER PRIMARY KEY CHECK(singleton=1), journal TEXT, boot TEXT, cursor INTEGER)')
             db.execute('CREATE TABLE IF NOT EXISTS mqtt_water_dispositions (number INTEGER PRIMARY KEY, observation_id TEXT NOT NULL, reason TEXT NOT NULL)')
@@ -69,6 +71,12 @@ class JournalRuntime(Simulation):
         if self.timing_sink is not None:
             self.timing_sink(dict(scope='consumer_cursor_commit',observation_id=row['observation_id'],number=number,
                                   disposition=disposition,cursor_commit=self.timing_clock()))
+
+    def analysis_history(self,now):
+        return self.flow_time_audit.view(self.rows,now)
+
+    def record_analysis(self,feature_window):
+        self.flow_time_audit.record(feature_window)
 
     def step(self, now):
         if now.tzinfo is None or now < self.last:

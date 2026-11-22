@@ -66,6 +66,12 @@ class Simulation:
         self.last = now
         return self.publish(now)
 
+    def analysis_history(self,now):
+        return self.rows
+
+    def record_analysis(self,feature_window):
+        pass
+
     def publish(self, now):
         """Shared analysis for received observations; never generates inputs."""
         cutoff = (now-timedelta(seconds=180)).isoformat()
@@ -83,11 +89,14 @@ class Simulation:
         end=max(endpoints)
         if end < self.next_end or (now-end).total_seconds() >= 10:
             return None
+        history=self.analysis_history(now)
+        if not history:return None  # No invented source/identity when all evidence is unusable.
         config = dict(width=30, lateness=2, ttl=10, flow_threshold=0.1)
         with timed_phase('alignment'):
-            window = align(self.rows, [end], **config)["windows"][0]
+            window = align(history, [end], **config)["windows"][0]
         with timed_phase('checkpoint_compute_write_fsync'):
-            fw = save(self.checkpoints, window, self.rows, alignment_config=config)
+            fw = save(self.checkpoints, window, history, alignment_config=config)
+        self.record_analysis(fw)
         with timed_phase('experiment_projection'):
             self.queries.publish('experiment',dict(schema_version='1.1',trial_id=self.trial,
                 source='simulation',status='RUNNING',started_at=self.start.isoformat(),ended_at=None,
