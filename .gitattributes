@@ -60,3 +60,5 @@ docs/audit/mqtt-pilot-20261121/** -text whitespace=cr-at-eol,-blank-at-eol
 docs/audit/mqtt-hour-20261121/** -text whitespace=cr-at-eol,-blank-at-eol
 docs/audit/mqtt-overlap-20261122/** -text whitespace=cr-at-eol,-blank-at-eol
 docs/audit/mqtt-latency-layers-20261122/** -text whitespace=cr-at-eol,-blank-at-eol
+
+docs/audit/mqtt-temporal-fix-20261122/** -text whitespace=cr-at-eol,-blank-at-eol

@@ -1,0 +1,19 @@
+{
+  "hour-budget-scope.json": "793d6728ed9962e76ebee8356f264b402db83916ea9134a57de706a1ad67320e",
+  "hour-launch.json": "c27e4fbe8c32f3ed7d351b064f3d81891cc9671b2834b61ce4cb9f63827e89f5",
+  "launch_fixed_hour.py": "ea588b8c0e0fddddc095d276878f70b23c6e7942b1df58f93d1996c84a7331bb",
+  "replay-audit-integrity.json": "cdd45dcb7e73bb658c19786ae9063bbed0ac67352b15f5a1a417d19475251fed",
+  "replay-quarantine.json": "092643ff70e19757ccbdbd382abff8774631e42a0565f5ca61338c9787e2cbb7",
+  "replay-result.json": "facce59b9e94442fd3756384a3a054f31603499c2545827c0502b71bf826d6b9",
+  "replay-sample-comparison.jsonl": "a1a9b6207838db8085d605e49ceefd53d636bbaf0e209852375e48624d4fe938",
+  "replay_temporal_hour.py": "d5ef67a793b2c6fcc8d3f3167187b6274a927097af873981e4b0f744f46215e1",
+  "temporal-business.xml": "cc05130d97ccc63e659a72af0989596ab09fcf6b5fc14a8f38851b7987d82510",
+  "temporal-targeted.xml": "d4ab4ed2a72a2d3f468b969897c70b2ce563df22d73915aad89851b9beb914e6",
+  "verify_temporal_replay.py": "3c8a6cdc079147741cb1bd542f90d3d744885848961f7a2982db87565dd7b5a6",
+  "pilot/phases.jsonl": "edd9c9dc1f2f402fb72a50b31e04d2ff66a6eb37006d4df1b35036ddecdbcb89",
+  "pilot/plan.json": "72c35e9d3bfbe2c829a8ef4458357abee2584c48866fe36f84973e47a892e856",
+  "pilot/power-request.json": "c729a05fc24bf9a93d528aafa0ac6d641a9600fac0034b60a4095d36948eea93",
+  "pilot/result.json": "3695a352222f9b0128581ac0a2c651690602690d0865837cce1ec414cb67375f",
+  "pilot/runtime-lock.json": "ee848f6ad49c9b163293e32479b8cf75f9bae4e54b1e56b2c43d4533d11030a0",
+  "pilot/samples.jsonl": "14a8e242f4a8f928a5932961dcc57f6607db43f372ed191fc128ece660930996"
+}

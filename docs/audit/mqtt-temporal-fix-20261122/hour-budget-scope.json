@@ -1,0 +1,30 @@
+{
+  "kind": "temporary engineering budget; same-host MQTT simulation only",
+  "frozen_at_utc": "2026-11-22T03:28:02.420887+00:00",
+  "pilot": "pilot-fixed",
+  "revision": "5afa413430a6c53015d50a49de96ae6560931b9e",
+  "thresholds": {
+    "max_sample_gap_seconds": 7.5,
+    "min_coverage_ratio": 0.99,
+    "max_os_excluded_seconds": 1,
+    "max_collection_seconds": 1,
+    "max_process_rss_bytes": 268435456
+  },
+  "scope_excludes": [
+    "physical sensor acceptance",
+    "real cloud acceptance",
+    "overall product acceptance"
+  ],
+  "normal_seconds": 3600,
+  "total_planned_seconds": 3813,
+  "additional_review": [
+    "all seven phase assertions",
+    "cleanup and port closure",
+    "SQLite and OPEN uniqueness",
+    "ACK, consumption and checkpoint evidence",
+    "no unplanned OS exclusion above 1.05 seconds in non-startup/non-shutdown phases",
+    "power request restored",
+    "temporal quarantine raw/witness unchanged; analysis/checkpoint audit consistent; UNKNOWN stays UNKNOWN; no temporal analysis errors; review quarantine and coverage cost explicitly"
+  ],
+  "launcher_sha256": "ea588b8c0e0fddddc095d276878f70b23c6e7942b1df58f93d1996c84a7331bb"
+}
