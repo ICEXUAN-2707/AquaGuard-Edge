@@ -1,0 +1,16 @@
+{
+  "revision": "0f943b5101be9ec4bfe321d44f9aafa4d741b75a",
+  "files": {
+    "spikes/SP-02/src/core.py": "bf22abc24016ffb68f0cd4f20eab7125ace80d92991e53cbfeb5bacf9e6c246c",
+    "spikes/SP-02/src/ingress.py": "dba8fc581c8c80ecf9c112372ca04f3a5db811d602de3b2f35a64bacd38cd425",
+    "spikes/SP-02/src/cli.py": "424db935f51d64e668b44b069caafdafbb6eda21963d1895b472387b39d674dd",
+    "spikes/C-business/mqtt_journal.py": "6b912299a3a3774d2a49b2b344033247df22aeddbeae30994bf34a0f81e10094",
+    "spikes/C-business/online.py": "fa1717e0251ed67df96666561d8101c32b7f18eb7a04737528d390e85098f4b7",
+    "spikes/C-business/run.py": "d26085f57aaa42aa46c52749d2b9b0c3881821a340fa9c77a425b64613df5cd7",
+    "spikes/C-business/b_bridge.py": "385c0eaaeff7de221d72034d0ffaba6588afe2b50b137207ce2dd662d277a7aa",
+    "spikes/C-business/projections.py": "afc0610009e7786f788a61ec21933b5e9635fa0e9f77658a1ba3bd66e1b6ae78",
+    "spikes/SP-03-features/src/engine.py": "8c2ab28d583e4b9c24bd6cfcf39398efb7f7be6a75f119577b0fafdc2a1908bb",
+    "spikes/SP-03-features/src/basic_flow.py": "fb5c0f51b14ef5531d0feb4219a9a6c816515715ec6466a733ca12cd276afdfa",
+    "spikes/SP-03-features/src/continuous.py": "e0ffc16f6a36870ffa34cfdaf0331700970483f40b3ac58ab24699b1e7e4181d"
+  }
+}

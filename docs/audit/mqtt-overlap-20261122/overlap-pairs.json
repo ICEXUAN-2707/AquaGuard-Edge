@@ -1,0 +1,317 @@
+[
+  {
+    "rows": [
+      {
+        "schema_version": "1.1",
+        "observation_id": "8bdb329739c8432a7ae3cb75f7de8b68a66e7e14f0579f6a0f6ce3888f835c30",
+        "device_id": "demo01",
+        "sensor_type": "flow",
+        "boot_id": "afd7c0a1a08f4891b67bfce3310833f5",
+        "seq": 956,
+        "uptime_ms": 956000,
+        "event_time": null,
+        "received_at": "2026-11-21T11:56:42.125431Z",
+        "time_basis": "RECEIVED_FALLBACK",
+        "value": {
+          "pulse_count": 2,
+          "interval_ms": 1000,
+          "estimated_lpm": 0.2,
+          "calibration_id": "simulation-only"
+        },
+        "quality": "valid",
+        "source": "simulation"
+      },
+      {
+        "schema_version": "1.1",
+        "observation_id": "3faecfacfa46962bbdb7eb1b7094eb26cf49086e07bdaedea2067dee6932dd3a",
+        "device_id": "demo01",
+        "sensor_type": "flow",
+        "boot_id": "afd7c0a1a08f4891b67bfce3310833f5",
+        "seq": 957,
+        "uptime_ms": 957000,
+        "event_time": null,
+        "received_at": "2026-11-21T11:56:43.122285Z",
+        "time_basis": "RECEIVED_FALLBACK",
+        "value": {
+          "pulse_count": 2,
+          "interval_ms": 1000,
+          "estimated_lpm": 0.2,
+          "calibration_id": "simulation-only"
+        },
+        "quality": "valid",
+        "source": "simulation"
+      }
+    ],
+    "received_gap_seconds": 0.996854,
+    "publisher_monotonic_gap_seconds": 1.0120872000698,
+    "subscriber_monotonic_gap_seconds": 0.9971043999539688,
+    "wall_minus_monotonic_seconds": -0.0002503999539688051,
+    "overlap_seconds": 0.003145999999999982,
+    "replay_outcomes": [
+      "overlapping history",
+      "overlapping history",
+      "overlapping history",
+      "overlapping history",
+      "overlapping history"
+    ],
+    "publish_to_subscriber_start_seconds": [
+      0.016339800087735057,
+      0.0013569999719038606
+    ],
+    "wire_equals_normalized_except_received_at": true,
+    "same_boot": true,
+    "seq_delta": 1
+  },
+  {
+    "rows": [
+      {
+        "schema_version": "1.1",
+        "observation_id": "fd49e36722a4b18c125cf76211f79bb755024aa39c40d199587a310f52a7b683",
+        "device_id": "demo01",
+        "sensor_type": "flow",
+        "boot_id": "afd7c0a1a08f4891b67bfce3310833f5",
+        "seq": 1375,
+        "uptime_ms": 1375000,
+        "event_time": null,
+        "received_at": "2026-11-21T12:03:46.408919Z",
+        "time_basis": "RECEIVED_FALLBACK",
+        "value": {
+          "pulse_count": 2,
+          "interval_ms": 1000,
+          "estimated_lpm": 0.2,
+          "calibration_id": "simulation-only"
+        },
+        "quality": "valid",
+        "source": "simulation"
+      },
+      {
+        "schema_version": "1.1",
+        "observation_id": "eecf0acccea5874e3061fab6e8206a2546aad1dc811e2fd4839e96ffbee6cbed",
+        "device_id": "demo01",
+        "sensor_type": "flow",
+        "boot_id": "afd7c0a1a08f4891b67bfce3310833f5",
+        "seq": 1376,
+        "uptime_ms": 1376000,
+        "event_time": null,
+        "received_at": "2026-11-21T12:03:47.406263Z",
+        "time_basis": "RECEIVED_FALLBACK",
+        "value": {
+          "pulse_count": 2,
+          "interval_ms": 1000,
+          "estimated_lpm": 0.2,
+          "calibration_id": "simulation-only"
+        },
+        "quality": "valid",
+        "source": "simulation"
+      }
+    ],
+    "received_gap_seconds": 0.997344,
+    "publisher_monotonic_gap_seconds": 1.009329800028354,
+    "subscriber_monotonic_gap_seconds": 0.997441399958916,
+    "wall_minus_monotonic_seconds": -9.739995891600017e-05,
+    "overlap_seconds": 0.0026559999999999917,
+    "replay_outcomes": [
+      "overlapping history",
+      "overlapping history",
+      "overlapping history",
+      "overlapping history",
+      "overlapping history"
+    ],
+    "publish_to_subscriber_start_seconds": [
+      0.01332870009355247,
+      0.0014403000241145492
+    ],
+    "wire_equals_normalized_except_received_at": true,
+    "same_boot": true,
+    "seq_delta": 1
+  },
+  {
+    "rows": [
+      {
+        "schema_version": "1.1",
+        "observation_id": "543e9e570008853fa60c3fc87291950f2a014db91cfed96d7b4146718e686d29",
+        "device_id": "demo01",
+        "sensor_type": "flow",
+        "boot_id": "afd7c0a1a08f4891b67bfce3310833f5",
+        "seq": 1484,
+        "uptime_ms": 1484000,
+        "event_time": null,
+        "received_at": "2026-11-21T12:05:37.032551Z",
+        "time_basis": "RECEIVED_FALLBACK",
+        "value": {
+          "pulse_count": 2,
+          "interval_ms": 1000,
+          "estimated_lpm": 0.2,
+          "calibration_id": "simulation-only"
+        },
+        "quality": "valid",
+        "source": "simulation"
+      },
+      {
+        "schema_version": "1.1",
+        "observation_id": "969c4abd01bf9cecb1599baa6d6247cec773dbba3fc786b860a5fac78d522114",
+        "device_id": "demo01",
+        "sensor_type": "flow",
+        "boot_id": "afd7c0a1a08f4891b67bfce3310833f5",
+        "seq": 1485,
+        "uptime_ms": 1485000,
+        "event_time": null,
+        "received_at": "2026-11-21T12:05:38.027996Z",
+        "time_basis": "RECEIVED_FALLBACK",
+        "value": {
+          "pulse_count": 2,
+          "interval_ms": 1000,
+          "estimated_lpm": 0.2,
+          "calibration_id": "simulation-only"
+        },
+        "quality": "valid",
+        "source": "simulation"
+      }
+    ],
+    "received_gap_seconds": 0.995445,
+    "publisher_monotonic_gap_seconds": 1.0129407999338582,
+    "subscriber_monotonic_gap_seconds": 0.9958457000320777,
+    "wall_minus_monotonic_seconds": -0.00040070003207770544,
+    "overlap_seconds": 0.004554999999999976,
+    "replay_outcomes": [
+      "overlapping history",
+      "overlapping history",
+      "overlapping history",
+      "overlapping history",
+      "overlapping history"
+    ],
+    "publish_to_subscriber_start_seconds": [
+      0.018587199971079826,
+      0.0014921000692993402
+    ],
+    "wire_equals_normalized_except_received_at": true,
+    "same_boot": true,
+    "seq_delta": 1
+  },
+  {
+    "rows": [
+      {
+        "schema_version": "1.1",
+        "observation_id": "e9a67c55f1c9e3439dc72a4aa771baaad6621b76e715f3572acade034f910557",
+        "device_id": "demo01",
+        "sensor_type": "flow",
+        "boot_id": "afd7c0a1a08f4891b67bfce3310833f5",
+        "seq": 2280,
+        "uptime_ms": 2280000,
+        "event_time": null,
+        "received_at": "2026-11-21T12:19:02.903445Z",
+        "time_basis": "RECEIVED_FALLBACK",
+        "value": {
+          "pulse_count": 2,
+          "interval_ms": 1000,
+          "estimated_lpm": 0.2,
+          "calibration_id": "simulation-only"
+        },
+        "quality": "valid",
+        "source": "simulation"
+      },
+      {
+        "schema_version": "1.1",
+        "observation_id": "7f381e6d06dee1908a7e57c160890ea30a4aea058a9a19968be17587fad488e0",
+        "device_id": "demo01",
+        "sensor_type": "flow",
+        "boot_id": "afd7c0a1a08f4891b67bfce3310833f5",
+        "seq": 2281,
+        "uptime_ms": 2281000,
+        "event_time": null,
+        "received_at": "2026-11-21T12:19:03.899763Z",
+        "time_basis": "RECEIVED_FALLBACK",
+        "value": {
+          "pulse_count": 2,
+          "interval_ms": 1000,
+          "estimated_lpm": 0.2,
+          "calibration_id": "simulation-only"
+        },
+        "quality": "valid",
+        "source": "simulation"
+      }
+    ],
+    "received_gap_seconds": 0.996318,
+    "publisher_monotonic_gap_seconds": 1.0083206999115646,
+    "subscriber_monotonic_gap_seconds": 0.9959851999301463,
+    "wall_minus_monotonic_seconds": 0.00033280006985370036,
+    "overlap_seconds": 0.003681999999999963,
+    "replay_outcomes": [
+      "overlapping history",
+      "overlapping history",
+      "overlapping history",
+      "overlapping history",
+      "overlapping history"
+    ],
+    "publish_to_subscriber_start_seconds": [
+      0.013639500015415251,
+      0.0013040000339969993
+    ],
+    "wire_equals_normalized_except_received_at": true,
+    "same_boot": true,
+    "seq_delta": 1
+  },
+  {
+    "rows": [
+      {
+        "schema_version": "1.1",
+        "observation_id": "6cd87305f20978146a0a77589dda7992879839c5ace367108175c33f2d4009fc",
+        "device_id": "demo01",
+        "sensor_type": "flow",
+        "boot_id": "afd7c0a1a08f4891b67bfce3310833f5",
+        "seq": 3532,
+        "uptime_ms": 3532000,
+        "event_time": null,
+        "received_at": "2026-11-21T12:40:10.204175Z",
+        "time_basis": "RECEIVED_FALLBACK",
+        "value": {
+          "pulse_count": 2,
+          "interval_ms": 1000,
+          "estimated_lpm": 0.2,
+          "calibration_id": "simulation-only"
+        },
+        "quality": "valid",
+        "source": "simulation"
+      },
+      {
+        "schema_version": "1.1",
+        "observation_id": "8c20c88be2de5f70b6151b515d1b15b692a9d24c5416ebb8ed4605dba9773048",
+        "device_id": "demo01",
+        "sensor_type": "flow",
+        "boot_id": "afd7c0a1a08f4891b67bfce3310833f5",
+        "seq": 3533,
+        "uptime_ms": 3533000,
+        "event_time": null,
+        "received_at": "2026-11-21T12:40:11.201550Z",
+        "time_basis": "RECEIVED_FALLBACK",
+        "value": {
+          "pulse_count": 2,
+          "interval_ms": 1000,
+          "estimated_lpm": 0.2,
+          "calibration_id": "simulation-only"
+        },
+        "quality": "valid",
+        "source": "simulation"
+      }
+    ],
+    "received_gap_seconds": 0.997375,
+    "publisher_monotonic_gap_seconds": 1.0132646000711247,
+    "subscriber_monotonic_gap_seconds": 0.9974169000051916,
+    "wall_minus_monotonic_seconds": -4.1900005191553014e-05,
+    "overlap_seconds": 0.0026249999999999885,
+    "replay_outcomes": [
+      "overlapping history",
+      "overlapping history",
+      "overlapping history",
+      "overlapping history",
+      "overlapping history"
+    ],
+    "publish_to_subscriber_start_seconds": [
+      0.01732920005451888,
+      0.0014814999885857105
+    ],
+    "wire_equals_normalized_except_received_at": true,
+    "same_boot": true,
+    "seq_delta": 1
+  }
+]
