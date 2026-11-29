@@ -25,4 +25,9 @@
 - 本地截图与报告：web/test-results、web/playwright-report；既有回归结果：.local/frontend-regression/summary.json。
 - Actions 截图与报告：对应成功运行的 showcase-browser-evidence artifact，保留 30 天。
 
-GitHub Pages/Actions 在线结果以实际运行记录为准；本记录的本地通过不替代线上检查。线上验证完成后补记运行链接与站点地址。
+## 已完成的线上验收
+
+- 首次发布提交：`e11a85f`；[Actions 构建与发布记录](https://github.com/ICEXUAN-2707/AquaGuard-Edge/actions/runs/46261326218)，build/deploy 均 success。
+- [公开演示](https://icexuan-2707.github.io/AquaGuard-Edge/showcase.html) 已可访问。
+- 对真实线上 URL 执行相同 Playwright 验收：1 passed（17.0 秒）；覆盖四场景、模拟确认、评估分区、刷新、390px、控制台与请求隔离。线上截图位于本地 web/test-results，首发 CI 截图在上述运行的 artifact。
+- 完善交付记录时仅整理 Playwright 配置、增加 60 秒测试上限，不改网页产物；后续发布记录以分支最新成功 Actions 为准。
