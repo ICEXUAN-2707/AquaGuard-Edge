@@ -13,6 +13,8 @@ pytest-of-*/
 *.sqlite3
 node_modules/
 web/dist/
+web/test-results/
+web/playwright-report/
 b-repro-temp-*/
 
 # Isolated B experiment scratch outputs
