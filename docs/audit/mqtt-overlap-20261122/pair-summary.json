@@ -1,0 +1,119 @@
+{
+  "accepted_rows": 10765,
+  "flow_rows": 3589,
+  "overlap_pairs": 5,
+  "journal_sha256_before": "73af7094039f7745bf74491f89aa5ccd6f12db9c3fe8110e43ef52f4cfa2b15d",
+  "journal_sha256_after": "73af7094039f7745bf74491f89aa5ccd6f12db9c3fe8110e43ef52f4cfa2b15d",
+  "pairs": [
+    {
+      "received_gap_seconds": 0.996854,
+      "publisher_monotonic_gap_seconds": 1.0120872000698,
+      "subscriber_monotonic_gap_seconds": 0.9971043999539688,
+      "wall_minus_monotonic_seconds": -0.0002503999539688051,
+      "overlap_seconds": 0.003145999999999982,
+      "replay_outcomes": [
+        "overlapping history",
+        "overlapping history",
+        "overlapping history",
+        "overlapping history",
+        "overlapping history"
+      ],
+      "seq": [
+        956,
+        957
+      ],
+      "received_at": [
+        "2026-11-21T11:56:42.125431Z",
+        "2026-11-21T11:56:43.122285Z"
+      ]
+    },
+    {
+      "received_gap_seconds": 0.997344,
+      "publisher_monotonic_gap_seconds": 1.009329800028354,
+      "subscriber_monotonic_gap_seconds": 0.997441399958916,
+      "wall_minus_monotonic_seconds": -9.739995891600017e-05,
+      "overlap_seconds": 0.0026559999999999917,
+      "replay_outcomes": [
+        "overlapping history",
+        "overlapping history",
+        "overlapping history",
+        "overlapping history",
+        "overlapping history"
+      ],
+      "seq": [
+        1375,
+        1376
+      ],
+      "received_at": [
+        "2026-11-21T12:03:46.408919Z",
+        "2026-11-21T12:03:47.406263Z"
+      ]
+    },
+    {
+      "received_gap_seconds": 0.995445,
+      "publisher_monotonic_gap_seconds": 1.0129407999338582,
+      "subscriber_monotonic_gap_seconds": 0.9958457000320777,
+      "wall_minus_monotonic_seconds": -0.00040070003207770544,
+      "overlap_seconds": 0.004554999999999976,
+      "replay_outcomes": [
+        "overlapping history",
+        "overlapping history",
+        "overlapping history",
+        "overlapping history",
+        "overlapping history"
+      ],
+      "seq": [
+        1484,
+        1485
+      ],
+      "received_at": [
+        "2026-11-21T12:05:37.032551Z",
+        "2026-11-21T12:05:38.027996Z"
+      ]
+    },
+    {
+      "received_gap_seconds": 0.996318,
+      "publisher_monotonic_gap_seconds": 1.0083206999115646,
+      "subscriber_monotonic_gap_seconds": 0.9959851999301463,
+      "wall_minus_monotonic_seconds": 0.00033280006985370036,
+      "overlap_seconds": 0.003681999999999963,
+      "replay_outcomes": [
+        "overlapping history",
+        "overlapping history",
+        "overlapping history",
+        "overlapping history",
+        "overlapping history"
+      ],
+      "seq": [
+        2280,
+        2281
+      ],
+      "received_at": [
+        "2026-11-21T12:19:02.903445Z",
+        "2026-11-21T12:19:03.899763Z"
+      ]
+    },
+    {
+      "received_gap_seconds": 0.997375,
+      "publisher_monotonic_gap_seconds": 1.0132646000711247,
+      "subscriber_monotonic_gap_seconds": 0.9974169000051916,
+      "wall_minus_monotonic_seconds": -4.1900005191553014e-05,
+      "overlap_seconds": 0.0026249999999999885,
+      "replay_outcomes": [
+        "overlapping history",
+        "overlapping history",
+        "overlapping history",
+        "overlapping history",
+        "overlapping history"
+      ],
+      "seq": [
+        3532,
+        3533
+      ],
+      "received_at": [
+        "2026-11-21T12:40:10.204175Z",
+        "2026-11-21T12:40:11.201550Z"
+      ]
+    }
+  ]
+}

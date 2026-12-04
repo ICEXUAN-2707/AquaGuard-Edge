@@ -1,0 +1,141 @@
+{
+  "status": "REPRODUCED_WITH_CONTROLS",
+  "revision": "0f943b5101be9ec4bfe321d44f9aafa4d741b75a",
+  "repetitions": 5,
+  "checks": [
+    {
+      "case": "original pair",
+      "seq": [
+        956,
+        957
+      ],
+      "outcomes": [
+        "overlapping history",
+        "overlapping history",
+        "overlapping history",
+        "overlapping history",
+        "overlapping history"
+      ]
+    },
+    {
+      "case": "original pair",
+      "seq": [
+        1375,
+        1376
+      ],
+      "outcomes": [
+        "overlapping history",
+        "overlapping history",
+        "overlapping history",
+        "overlapping history",
+        "overlapping history"
+      ]
+    },
+    {
+      "case": "original pair",
+      "seq": [
+        1484,
+        1485
+      ],
+      "outcomes": [
+        "overlapping history",
+        "overlapping history",
+        "overlapping history",
+        "overlapping history",
+        "overlapping history"
+      ]
+    },
+    {
+      "case": "original pair",
+      "seq": [
+        2280,
+        2281
+      ],
+      "outcomes": [
+        "overlapping history",
+        "overlapping history",
+        "overlapping history",
+        "overlapping history",
+        "overlapping history"
+      ]
+    },
+    {
+      "case": "original pair",
+      "seq": [
+        3532,
+        3533
+      ],
+      "outcomes": [
+        "overlapping history",
+        "overlapping history",
+        "overlapping history",
+        "overlapping history",
+        "overlapping history"
+      ]
+    },
+    {
+      "case": "first full chain",
+      "outcomes": [
+        "overlapping flow intervals require explicit resolution",
+        "overlapping flow intervals require explicit resolution",
+        "overlapping flow intervals require explicit resolution",
+        "overlapping flow intervals require explicit resolution",
+        "overlapping flow intervals require explicit resolution"
+      ]
+    },
+    {
+      "case": "in-memory removal control only",
+      "removed_seq": 956,
+      "outcome": "PASS"
+    },
+    {
+      "case": "in-memory removal control only",
+      "removed_seq": 957,
+      "outcome": "PASS"
+    },
+    {
+      "case": "counterfactual timestamp control only",
+      "gap_seconds": 0.999999,
+      "outcomes": [
+        "overlapping history",
+        "overlapping history",
+        "overlapping history",
+        "overlapping history",
+        "overlapping history"
+      ]
+    },
+    {
+      "case": "counterfactual timestamp control only",
+      "gap_seconds": 1,
+      "outcomes": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ]
+    },
+    {
+      "case": "counterfactual timestamp control only",
+      "gap_seconds": 1.000001,
+      "outcomes": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ]
+    },
+    {
+      "case": "retention replay",
+      "offset_seconds": 60,
+      "outcome": "overlapping history"
+    },
+    {
+      "case": "retention replay",
+      "offset_seconds": 185,
+      "outcome": "PASS"
+    }
+  ],
+  "scope": "offline fixtures only; no DB writes, timestamps altered only in counterfactual memory controls; no algorithm changes"
+}

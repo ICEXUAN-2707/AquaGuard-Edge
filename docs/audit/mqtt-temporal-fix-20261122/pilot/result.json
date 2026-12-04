@@ -1,0 +1,1061 @@
+{
+  "execution_status": "COMPLETED",
+  "acceptance_passed": false,
+  "long_run_acceptance": false,
+  "completed_phases": [
+    "startup",
+    "continuous",
+    "publisher_stop",
+    "resume_duplicate",
+    "edge_restart",
+    "new_boot",
+    "shutdown"
+  ],
+  "phase_assertions": {
+    "startup": {
+      "status": "SATISFIED",
+      "checks": [
+        {
+          "name": "one_open_water_event",
+          "satisfied": true
+        },
+        {
+          "name": "simulation_origin",
+          "satisfied": true
+        },
+        {
+          "name": "expected_consumer_boot",
+          "satisfied": true
+        },
+        {
+          "name": "water_active",
+          "satisfied": true
+        }
+      ],
+      "evidence": {
+        "before": {
+          "water_events": [],
+          "water_transitions": 0,
+          "boot": null,
+          "cursor": 0,
+          "quarantine": 0,
+          "duplicates": 0,
+          "note": "Business transaction and Journal count are separate observational snapshots."
+        },
+        "after": {
+          "water_events": [
+            {
+              "ack_status": "UNACKNOWLEDGED",
+              "created_at": "2026-11-22T03:23:09.040601Z",
+              "device_id": "demo01",
+              "escalation_level": "L2",
+              "event_id": "f996d638-bd0d-4da3-bcb0-a7fa1097d623",
+              "event_type": "WATER_CONTACT",
+              "lifecycle": "OPEN",
+              "origin": "simulation",
+              "physical_status": "ACTIVE",
+              "schema_version": "1.1",
+              "version": 1
+            }
+          ],
+          "water_transitions": 1,
+          "boot": "cf6c7da174724f5a80469c99435e8973",
+          "cursor": 114,
+          "quarantine": 0,
+          "duplicates": 0,
+          "note": "Business transaction and Journal count are separate observational snapshots."
+        }
+      }
+    },
+    "continuous": {
+      "status": "SATISFIED",
+      "checks": [
+        {
+          "name": "one_open_water_event",
+          "satisfied": true
+        },
+        {
+          "name": "simulation_origin",
+          "satisfied": true
+        },
+        {
+          "name": "expected_consumer_boot",
+          "satisfied": true
+        },
+        {
+          "name": "water_active",
+          "satisfied": true
+        },
+        {
+          "name": "normal_samples_present",
+          "satisfied": true
+        },
+        {
+          "name": "normal_live_available",
+          "satisfied": true
+        }
+      ],
+      "evidence": {
+        "before": {
+          "water_events": [
+            {
+              "ack_status": "UNACKNOWLEDGED",
+              "created_at": "2026-11-22T03:23:09.040601Z",
+              "device_id": "demo01",
+              "escalation_level": "L2",
+              "event_id": "f996d638-bd0d-4da3-bcb0-a7fa1097d623",
+              "event_type": "WATER_CONTACT",
+              "lifecycle": "OPEN",
+              "origin": "simulation",
+              "physical_status": "ACTIVE",
+              "schema_version": "1.1",
+              "version": 1
+            }
+          ],
+          "water_transitions": 1,
+          "boot": "cf6c7da174724f5a80469c99435e8973",
+          "cursor": 114,
+          "quarantine": 0,
+          "duplicates": 0,
+          "note": "Business transaction and Journal count are separate observational snapshots."
+        },
+        "after": {
+          "water_events": [
+            {
+              "ack_status": "UNACKNOWLEDGED",
+              "created_at": "2026-11-22T03:23:09.040601Z",
+              "device_id": "demo01",
+              "escalation_level": "L2",
+              "event_id": "f996d638-bd0d-4da3-bcb0-a7fa1097d623",
+              "event_type": "WATER_CONTACT",
+              "lifecycle": "OPEN",
+              "origin": "simulation",
+              "physical_status": "ACTIVE",
+              "schema_version": "1.1",
+              "version": 1
+            }
+          ],
+          "water_transitions": 1,
+          "boot": "cf6c7da174724f5a80469c99435e8973",
+          "cursor": 292,
+          "quarantine": 0,
+          "duplicates": 0,
+          "note": "Business transaction and Journal count are separate observational snapshots."
+        }
+      }
+    },
+    "publisher_stop": {
+      "status": "SATISFIED",
+      "checks": [
+        {
+          "name": "one_open_water_event",
+          "satisfied": true
+        },
+        {
+          "name": "simulation_origin",
+          "satisfied": true
+        },
+        {
+          "name": "expected_consumer_boot",
+          "satisfied": true
+        },
+        {
+          "name": "water_unknown_after_ttl",
+          "satisfied": true
+        },
+        {
+          "name": "same_event_after_expiry",
+          "satisfied": true
+        }
+      ],
+      "evidence": {
+        "before": {
+          "water_events": [
+            {
+              "ack_status": "UNACKNOWLEDGED",
+              "created_at": "2026-11-22T03:23:09.040601Z",
+              "device_id": "demo01",
+              "escalation_level": "L2",
+              "event_id": "f996d638-bd0d-4da3-bcb0-a7fa1097d623",
+              "event_type": "WATER_CONTACT",
+              "lifecycle": "OPEN",
+              "origin": "simulation",
+              "physical_status": "ACTIVE",
+              "schema_version": "1.1",
+              "version": 1
+            }
+          ],
+          "water_transitions": 1,
+          "boot": "cf6c7da174724f5a80469c99435e8973",
+          "cursor": 292,
+          "quarantine": 0,
+          "duplicates": 0,
+          "note": "Business transaction and Journal count are separate observational snapshots."
+        },
+        "after": {
+          "water_events": [
+            {
+              "ack_status": "UNACKNOWLEDGED",
+              "created_at": "2026-11-22T03:23:09.040601Z",
+              "device_id": "demo01",
+              "escalation_level": "L2",
+              "event_id": "f996d638-bd0d-4da3-bcb0-a7fa1097d623",
+              "event_type": "WATER_CONTACT",
+              "lifecycle": "OPEN",
+              "origin": "simulation",
+              "physical_status": "UNKNOWN",
+              "schema_version": "1.1",
+              "version": 2
+            }
+          ],
+          "water_transitions": 2,
+          "boot": "cf6c7da174724f5a80469c99435e8973",
+          "cursor": 293,
+          "quarantine": 0,
+          "duplicates": 0,
+          "note": "Business transaction and Journal count are separate observational snapshots."
+        }
+      }
+    },
+    "resume_duplicate": {
+      "status": "SATISFIED",
+      "checks": [
+        {
+          "name": "one_open_water_event",
+          "satisfied": true
+        },
+        {
+          "name": "simulation_origin",
+          "satisfied": true
+        },
+        {
+          "name": "expected_consumer_boot",
+          "satisfied": true
+        },
+        {
+          "name": "water_active",
+          "satisfied": true
+        },
+        {
+          "name": "event_identity_preserved",
+          "satisfied": true
+        },
+        {
+          "name": "ack_state_preserved",
+          "satisfied": true
+        },
+        {
+          "name": "cursor_non_decreasing",
+          "satisfied": true
+        },
+        {
+          "name": "duplicates_observed",
+          "satisfied": true
+        },
+        {
+          "name": "only_expected_restore_transition",
+          "satisfied": true
+        }
+      ],
+      "evidence": {
+        "before": {
+          "water_events": [
+            {
+              "ack_status": "UNACKNOWLEDGED",
+              "created_at": "2026-11-22T03:23:09.040601Z",
+              "device_id": "demo01",
+              "escalation_level": "L2",
+              "event_id": "f996d638-bd0d-4da3-bcb0-a7fa1097d623",
+              "event_type": "WATER_CONTACT",
+              "lifecycle": "OPEN",
+              "origin": "simulation",
+              "physical_status": "UNKNOWN",
+              "schema_version": "1.1",
+              "version": 2
+            }
+          ],
+          "water_transitions": 2,
+          "boot": "cf6c7da174724f5a80469c99435e8973",
+          "cursor": 293,
+          "quarantine": 0,
+          "duplicates": 0,
+          "note": "Business transaction and Journal count are separate observational snapshots."
+        },
+        "after": {
+          "water_events": [
+            {
+              "ack_status": "UNACKNOWLEDGED",
+              "created_at": "2026-11-22T03:23:09.040601Z",
+              "device_id": "demo01",
+              "escalation_level": "L2",
+              "event_id": "f996d638-bd0d-4da3-bcb0-a7fa1097d623",
+              "event_type": "WATER_CONTACT",
+              "lifecycle": "OPEN",
+              "origin": "simulation",
+              "physical_status": "ACTIVE",
+              "schema_version": "1.1",
+              "version": 3
+            }
+          ],
+          "water_transitions": 3,
+          "boot": "cf6c7da174724f5a80469c99435e8973",
+          "cursor": 423,
+          "quarantine": 0,
+          "duplicates": 3,
+          "note": "Business transaction and Journal count are separate observational snapshots."
+        }
+      }
+    },
+    "edge_restart": {
+      "status": "SATISFIED",
+      "checks": [
+        {
+          "name": "one_open_water_event",
+          "satisfied": true
+        },
+        {
+          "name": "simulation_origin",
+          "satisfied": true
+        },
+        {
+          "name": "expected_consumer_boot",
+          "satisfied": true
+        },
+        {
+          "name": "water_active",
+          "satisfied": true
+        },
+        {
+          "name": "event_identity_preserved",
+          "satisfied": true
+        },
+        {
+          "name": "ack_state_preserved",
+          "satisfied": true
+        },
+        {
+          "name": "cursor_non_decreasing",
+          "satisfied": true
+        }
+      ],
+      "evidence": {
+        "before": {
+          "water_events": [
+            {
+              "ack_status": "UNACKNOWLEDGED",
+              "created_at": "2026-11-22T03:23:09.040601Z",
+              "device_id": "demo01",
+              "escalation_level": "L2",
+              "event_id": "f996d638-bd0d-4da3-bcb0-a7fa1097d623",
+              "event_type": "WATER_CONTACT",
+              "lifecycle": "OPEN",
+              "origin": "simulation",
+              "physical_status": "ACTIVE",
+              "schema_version": "1.1",
+              "version": 3
+            }
+          ],
+          "water_transitions": 3,
+          "boot": "cf6c7da174724f5a80469c99435e8973",
+          "cursor": 423,
+          "quarantine": 0,
+          "duplicates": 3,
+          "note": "Business transaction and Journal count are separate observational snapshots."
+        },
+        "after": {
+          "water_events": [
+            {
+              "ack_status": "UNACKNOWLEDGED",
+              "created_at": "2026-11-22T03:23:09.040601Z",
+              "device_id": "demo01",
+              "escalation_level": "L2",
+              "event_id": "f996d638-bd0d-4da3-bcb0-a7fa1097d623",
+              "event_type": "WATER_CONTACT",
+              "lifecycle": "OPEN",
+              "origin": "simulation",
+              "physical_status": "ACTIVE",
+              "schema_version": "1.1",
+              "version": 3
+            }
+          ],
+          "water_transitions": 3,
+          "boot": "cf6c7da174724f5a80469c99435e8973",
+          "cursor": 555,
+          "quarantine": 0,
+          "duplicates": 3,
+          "note": "Business transaction and Journal count are separate observational snapshots."
+        }
+      }
+    },
+    "new_boot": {
+      "status": "SATISFIED",
+      "checks": [
+        {
+          "name": "one_open_water_event",
+          "satisfied": true
+        },
+        {
+          "name": "simulation_origin",
+          "satisfied": true
+        },
+        {
+          "name": "expected_consumer_boot",
+          "satisfied": true
+        },
+        {
+          "name": "water_active",
+          "satisfied": true
+        },
+        {
+          "name": "event_identity_preserved",
+          "satisfied": true
+        },
+        {
+          "name": "ack_state_preserved",
+          "satisfied": true
+        },
+        {
+          "name": "cursor_non_decreasing",
+          "satisfied": true
+        },
+        {
+          "name": "retired_boot_batch_quarantined",
+          "satisfied": true
+        }
+      ],
+      "evidence": {
+        "before": {
+          "water_events": [
+            {
+              "ack_status": "UNACKNOWLEDGED",
+              "created_at": "2026-11-22T03:23:09.040601Z",
+              "device_id": "demo01",
+              "escalation_level": "L2",
+              "event_id": "f996d638-bd0d-4da3-bcb0-a7fa1097d623",
+              "event_type": "WATER_CONTACT",
+              "lifecycle": "OPEN",
+              "origin": "simulation",
+              "physical_status": "ACTIVE",
+              "schema_version": "1.1",
+              "version": 3
+            }
+          ],
+          "water_transitions": 3,
+          "boot": "cf6c7da174724f5a80469c99435e8973",
+          "cursor": 555,
+          "quarantine": 0,
+          "duplicates": 3,
+          "note": "Business transaction and Journal count are separate observational snapshots."
+        },
+        "after": {
+          "water_events": [
+            {
+              "ack_status": "UNACKNOWLEDGED",
+              "created_at": "2026-11-22T03:23:09.040601Z",
+              "device_id": "demo01",
+              "escalation_level": "L2",
+              "event_id": "f996d638-bd0d-4da3-bcb0-a7fa1097d623",
+              "event_type": "WATER_CONTACT",
+              "lifecycle": "OPEN",
+              "origin": "simulation",
+              "physical_status": "ACTIVE",
+              "schema_version": "1.1",
+              "version": 3
+            }
+          ],
+          "water_transitions": 3,
+          "boot": "dd96687c72a74874968686ad6fe17ed4",
+          "cursor": 687,
+          "quarantine": 3,
+          "duplicates": 3,
+          "note": "Business transaction and Journal count are separate observational snapshots."
+        }
+      }
+    },
+    "shutdown": {
+      "status": "SATISFIED",
+      "checks": [
+        {
+          "name": "one_open_water_event",
+          "satisfied": true
+        },
+        {
+          "name": "simulation_origin",
+          "satisfied": true
+        }
+      ],
+      "evidence": {
+        "before": {
+          "water_events": [
+            {
+              "ack_status": "UNACKNOWLEDGED",
+              "created_at": "2026-11-22T03:23:09.040601Z",
+              "device_id": "demo01",
+              "escalation_level": "L2",
+              "event_id": "f996d638-bd0d-4da3-bcb0-a7fa1097d623",
+              "event_type": "WATER_CONTACT",
+              "lifecycle": "OPEN",
+              "origin": "simulation",
+              "physical_status": "ACTIVE",
+              "schema_version": "1.1",
+              "version": 3
+            }
+          ],
+          "water_transitions": 3,
+          "boot": "dd96687c72a74874968686ad6fe17ed4",
+          "cursor": 687,
+          "quarantine": 3,
+          "duplicates": 3,
+          "note": "Business transaction and Journal count are separate observational snapshots."
+        },
+        "after": {
+          "water_events": [
+            {
+              "ack_status": "UNACKNOWLEDGED",
+              "created_at": "2026-11-22T03:23:09.040601Z",
+              "device_id": "demo01",
+              "escalation_level": "L2",
+              "event_id": "f996d638-bd0d-4da3-bcb0-a7fa1097d623",
+              "event_type": "WATER_CONTACT",
+              "lifecycle": "OPEN",
+              "origin": "simulation",
+              "physical_status": "ACTIVE",
+              "schema_version": "1.1",
+              "version": 3
+            }
+          ],
+          "water_transitions": 3,
+          "boot": "dd96687c72a74874968686ad6fe17ed4",
+          "cursor": 687,
+          "quarantine": 3,
+          "duplicates": 3,
+          "note": "Business transaction and Journal count are separate observational snapshots."
+        }
+      }
+    }
+  },
+  "observation_checks": {
+    "startup": {
+      "samples": 8,
+      "expected_samples": 9,
+      "planned_duration_seconds": 45,
+      "actual_duration_seconds": 45.0,
+      "coverage_ratio": 0.8888888888888888,
+      "clock_quantization_allowance_seconds": 0.05,
+      "max_sample_gap_seconds": 6.406000000075437,
+      "os_excluded_seconds": 0.006979199999477714,
+      "max_collection_seconds": 0.0779999999795109,
+      "resources_complete": true,
+      "os_clock_complete": true,
+      "processes": [
+        {
+          "name": "broker",
+          "pid": 48420,
+          "creation_filetime": 134397913827103024,
+          "max_rss_bytes": 9392128,
+          "max_cpu_seconds": 0.125
+        },
+        {
+          "name": "subscriber",
+          "pid": 52616,
+          "creation_filetime": 134397913828562469,
+          "max_rss_bytes": 4550656,
+          "max_cpu_seconds": 0.015625
+        },
+        {
+          "name": "edge",
+          "pid": 20544,
+          "creation_filetime": 134397913844373735,
+          "max_rss_bytes": 4571136,
+          "max_cpu_seconds": 0
+        },
+        {
+          "name": "publisher",
+          "pid": 16912,
+          "creation_filetime": 134397913877058713,
+          "max_rss_bytes": 4538368,
+          "max_cpu_seconds": 0.015625
+        }
+      ],
+      "thresholds": {
+        "max_sample_gap_seconds": 7.5,
+        "min_coverage_ratio": 0.99,
+        "max_os_excluded_seconds": 1,
+        "max_collection_seconds": 1,
+        "max_process_rss_bytes": 268435456
+      },
+      "status": "VIOLATED",
+      "note": "OS clock difference is low-power excluded time evidence, not a root-cause verdict. Bounds cover observed direct children only. Not overall acceptance.",
+      "checks": {
+        "coverage": false,
+        "gap": true,
+        "os_excluded": true,
+        "collection": true,
+        "rss": true
+      }
+    },
+    "continuous": {
+      "samples": 12,
+      "expected_samples": 12,
+      "planned_duration_seconds": 60,
+      "actual_duration_seconds": 60.0,
+      "coverage_ratio": 1,
+      "clock_quantization_allowance_seconds": 0.05,
+      "max_sample_gap_seconds": 5.0,
+      "os_excluded_seconds": 0,
+      "max_collection_seconds": 0.10999999998603016,
+      "resources_complete": true,
+      "os_clock_complete": true,
+      "processes": [
+        {
+          "name": "broker",
+          "pid": 48420,
+          "creation_filetime": 134397913827103024,
+          "max_rss_bytes": 9326592,
+          "max_cpu_seconds": 0.265625
+        },
+        {
+          "name": "subscriber",
+          "pid": 52616,
+          "creation_filetime": 134397913828562469,
+          "max_rss_bytes": 4517888,
+          "max_cpu_seconds": 0.015625
+        },
+        {
+          "name": "edge",
+          "pid": 20544,
+          "creation_filetime": 134397913844373735,
+          "max_rss_bytes": 4538368,
+          "max_cpu_seconds": 0
+        },
+        {
+          "name": "publisher",
+          "pid": 16912,
+          "creation_filetime": 134397913877058713,
+          "max_rss_bytes": 4509696,
+          "max_cpu_seconds": 0.015625
+        }
+      ],
+      "thresholds": {
+        "max_sample_gap_seconds": 7.5,
+        "min_coverage_ratio": 0.99,
+        "max_os_excluded_seconds": 1,
+        "max_collection_seconds": 1,
+        "max_process_rss_bytes": 268435456
+      },
+      "status": "SATISFIED",
+      "note": "OS clock difference is low-power excluded time evidence, not a root-cause verdict. Bounds cover observed direct children only. Not overall acceptance.",
+      "checks": {
+        "coverage": true,
+        "gap": true,
+        "os_excluded": true,
+        "collection": true,
+        "rss": true
+      }
+    },
+    "publisher_stop": {
+      "samples": 4,
+      "expected_samples": 4,
+      "planned_duration_seconds": 18,
+      "actual_duration_seconds": 18.0,
+      "coverage_ratio": 1,
+      "clock_quantization_allowance_seconds": 0.05,
+      "max_sample_gap_seconds": 5.0,
+      "os_excluded_seconds": 0,
+      "max_collection_seconds": 0.0470000000204891,
+      "resources_complete": true,
+      "os_clock_complete": true,
+      "processes": [
+        {
+          "name": "broker",
+          "pid": 48420,
+          "creation_filetime": 134397913827103024,
+          "max_rss_bytes": 9326592,
+          "max_cpu_seconds": 0.296875
+        },
+        {
+          "name": "subscriber",
+          "pid": 52616,
+          "creation_filetime": 134397913828562469,
+          "max_rss_bytes": 4517888,
+          "max_cpu_seconds": 0.015625
+        },
+        {
+          "name": "edge",
+          "pid": 20544,
+          "creation_filetime": 134397913844373735,
+          "max_rss_bytes": 4538368,
+          "max_cpu_seconds": 0
+        }
+      ],
+      "thresholds": {
+        "max_sample_gap_seconds": 7.5,
+        "min_coverage_ratio": 0.99,
+        "max_os_excluded_seconds": 1,
+        "max_collection_seconds": 1,
+        "max_process_rss_bytes": 268435456
+      },
+      "status": "SATISFIED",
+      "note": "OS clock difference is low-power excluded time evidence, not a root-cause verdict. Bounds cover observed direct children only. Not overall acceptance.",
+      "checks": {
+        "coverage": true,
+        "gap": true,
+        "os_excluded": true,
+        "collection": true,
+        "rss": true
+      }
+    },
+    "resume_duplicate": {
+      "samples": 9,
+      "expected_samples": 9,
+      "planned_duration_seconds": 45,
+      "actual_duration_seconds": 45.0,
+      "coverage_ratio": 1,
+      "clock_quantization_allowance_seconds": 0.05,
+      "max_sample_gap_seconds": 5.016000000061467,
+      "os_excluded_seconds": 0,
+      "max_collection_seconds": 0.0470000000204891,
+      "resources_complete": true,
+      "os_clock_complete": true,
+      "processes": [
+        {
+          "name": "broker",
+          "pid": 48420,
+          "creation_filetime": 134397913827103024,
+          "max_rss_bytes": 9326592,
+          "max_cpu_seconds": 0.375
+        },
+        {
+          "name": "subscriber",
+          "pid": 52616,
+          "creation_filetime": 134397913828562469,
+          "max_rss_bytes": 4517888,
+          "max_cpu_seconds": 0.015625
+        },
+        {
+          "name": "edge",
+          "pid": 20544,
+          "creation_filetime": 134397913844373735,
+          "max_rss_bytes": 4538368,
+          "max_cpu_seconds": 0
+        },
+        {
+          "name": "publisher",
+          "pid": 29892,
+          "creation_filetime": 134397915054962585,
+          "max_rss_bytes": 4538368,
+          "max_cpu_seconds": 0.015625
+        }
+      ],
+      "thresholds": {
+        "max_sample_gap_seconds": 7.5,
+        "min_coverage_ratio": 0.99,
+        "max_os_excluded_seconds": 1,
+        "max_collection_seconds": 1,
+        "max_process_rss_bytes": 268435456
+      },
+      "status": "SATISFIED",
+      "note": "OS clock difference is low-power excluded time evidence, not a root-cause verdict. Bounds cover observed direct children only. Not overall acceptance.",
+      "checks": {
+        "coverage": true,
+        "gap": true,
+        "os_excluded": true,
+        "collection": true,
+        "rss": true
+      }
+    },
+    "edge_restart": {
+      "samples": 9,
+      "expected_samples": 9,
+      "planned_duration_seconds": 45,
+      "actual_duration_seconds": 45.0,
+      "coverage_ratio": 1,
+      "clock_quantization_allowance_seconds": 0.05,
+      "max_sample_gap_seconds": 5.0,
+      "os_excluded_seconds": 0.008022299996810034,
+      "max_collection_seconds": 0.0470000000204891,
+      "resources_complete": true,
+      "os_clock_complete": true,
+      "processes": [
+        {
+          "name": "broker",
+          "pid": 48420,
+          "creation_filetime": 134397913827103024,
+          "max_rss_bytes": 9326592,
+          "max_cpu_seconds": 0.53125
+        },
+        {
+          "name": "subscriber",
+          "pid": 52616,
+          "creation_filetime": 134397913828562469,
+          "max_rss_bytes": 4517888,
+          "max_cpu_seconds": 0.015625
+        },
+        {
+          "name": "publisher",
+          "pid": 29892,
+          "creation_filetime": 134397915054962585,
+          "max_rss_bytes": 4513792,
+          "max_cpu_seconds": 0.015625
+        },
+        {
+          "name": "edge",
+          "pid": 32820,
+          "creation_filetime": 134397915505040897,
+          "max_rss_bytes": 4567040,
+          "max_cpu_seconds": 0.015625
+        }
+      ],
+      "thresholds": {
+        "max_sample_gap_seconds": 7.5,
+        "min_coverage_ratio": 0.99,
+        "max_os_excluded_seconds": 1,
+        "max_collection_seconds": 1,
+        "max_process_rss_bytes": 268435456
+      },
+      "status": "SATISFIED",
+      "note": "OS clock difference is low-power excluded time evidence, not a root-cause verdict. Bounds cover observed direct children only. Not overall acceptance.",
+      "checks": {
+        "coverage": true,
+        "gap": true,
+        "os_excluded": true,
+        "collection": true,
+        "rss": true
+      }
+    },
+    "new_boot": {
+      "samples": 9,
+      "expected_samples": 9,
+      "planned_duration_seconds": 45,
+      "actual_duration_seconds": 45.0,
+      "coverage_ratio": 1,
+      "clock_quantization_allowance_seconds": 0.05,
+      "max_sample_gap_seconds": 5.015999999945052,
+      "os_excluded_seconds": 0.002858600055333227,
+      "max_collection_seconds": 0.062000000034458935,
+      "resources_complete": true,
+      "os_clock_complete": true,
+      "processes": [
+        {
+          "name": "broker",
+          "pid": 48420,
+          "creation_filetime": 134397913827103024,
+          "max_rss_bytes": 9326592,
+          "max_cpu_seconds": 0.546875
+        },
+        {
+          "name": "subscriber",
+          "pid": 52616,
+          "creation_filetime": 134397913828562469,
+          "max_rss_bytes": 4517888,
+          "max_cpu_seconds": 0.015625
+        },
+        {
+          "name": "edge",
+          "pid": 32820,
+          "creation_filetime": 134397915505040897,
+          "max_rss_bytes": 4538368,
+          "max_cpu_seconds": 0.015625
+        },
+        {
+          "name": "publisher",
+          "pid": 9268,
+          "creation_filetime": 134397915955875754,
+          "max_rss_bytes": 4542464,
+          "max_cpu_seconds": 0
+        }
+      ],
+      "thresholds": {
+        "max_sample_gap_seconds": 7.5,
+        "min_coverage_ratio": 0.99,
+        "max_os_excluded_seconds": 1,
+        "max_collection_seconds": 1,
+        "max_process_rss_bytes": 268435456
+      },
+      "status": "SATISFIED",
+      "note": "OS clock difference is low-power excluded time evidence, not a root-cause verdict. Bounds cover observed direct children only. Not overall acceptance.",
+      "checks": {
+        "coverage": true,
+        "gap": true,
+        "os_excluded": true,
+        "collection": true,
+        "rss": true
+      }
+    },
+    "shutdown": {
+      "samples": 3,
+      "expected_samples": 3,
+      "planned_duration_seconds": 15,
+      "actual_duration_seconds": 15.0,
+      "coverage_ratio": 1,
+      "clock_quantization_allowance_seconds": 0.05,
+      "max_sample_gap_seconds": 5.0,
+      "os_excluded_seconds": 0.007569900015369058,
+      "max_collection_seconds": 0.030999999959021807,
+      "resources_complete": false,
+      "os_clock_complete": true,
+      "processes": [],
+      "thresholds": {
+        "max_sample_gap_seconds": 7.5,
+        "min_coverage_ratio": 0.99,
+        "max_os_excluded_seconds": 1,
+        "max_collection_seconds": 1,
+        "max_process_rss_bytes": 268435456
+      },
+      "status": "INCOMPLETE",
+      "note": "OS clock difference is low-power excluded time evidence, not a root-cause verdict. Bounds cover observed direct children only. Not overall acceptance."
+    }
+  },
+  "error_type": null,
+  "cleanup": {
+    "all_exited": true,
+    "children": [
+      {
+        "name": "broker",
+        "pid": 48420,
+        "exit_code": 1,
+        "exit_confirmed": true
+      },
+      {
+        "name": "subscriber",
+        "pid": 52616,
+        "exit_code": 1,
+        "exit_confirmed": true
+      },
+      {
+        "name": "edge",
+        "pid": 20544,
+        "exit_code": 1,
+        "exit_confirmed": true
+      },
+      {
+        "name": "publisher",
+        "pid": 16912,
+        "exit_code": 0,
+        "exit_confirmed": true
+      },
+      {
+        "name": "publisher",
+        "pid": 29892,
+        "exit_code": 0,
+        "exit_confirmed": true
+      },
+      {
+        "name": "edge",
+        "pid": 32820,
+        "exit_code": 1,
+        "exit_confirmed": true
+      },
+      {
+        "name": "publisher",
+        "pid": 9268,
+        "exit_code": 0,
+        "exit_confirmed": true
+      }
+    ],
+    "failures": []
+  },
+  "exit_checks": {
+    "business_quick_check": [
+      "ok"
+    ],
+    "duplicate_open_groups": 0,
+    "journal_quick_check": [
+      "ok"
+    ],
+    "capacity": {
+      "scope": "read_only_mqtt_capacity",
+      "counts": {
+        "observations": 684,
+        "attempts": 687,
+        "rejected": 0
+      },
+      "consumer_cursor": 687,
+      "journal_latest_attempt": 687,
+      "pending_eligible_attempts": 0,
+      "journal_bytes": 847872,
+      "business_bytes": 1794048,
+      "file_bytes": {
+        "journal": {
+          "main": 847872,
+          "wal": 0,
+          "shm": 0
+        },
+        "business": {
+          "main": 1794048,
+          "wal": 0,
+          "shm": 0
+        }
+      },
+      "note": "Separate databases and file sizes are not atomic snapshots; backlog is observational. Legacy byte fields are main files only; file_bytes includes WAL/SHM. No performance or long-duration acceptance."
+    },
+    "ok": true,
+    "ports_closed": {
+      "mqtt": true,
+      "http": true
+    },
+    "ack_evidence": {
+      "scope": "subscriber_local_commit_ack_submission",
+      "records": 687,
+      "completed": 687,
+      "incomplete": 0,
+      "invalid": 0,
+      "broker_confirmation": "NOT_MEASURED",
+      "acceptance_passed": false,
+      "note": "Latency describes completed valid records only; all incomplete/invalid records remain counted. Not publisher-to-business or cloud latency.",
+      "receive_to_commit_seconds": {
+        "samples": 687,
+        "p50": 0.00856499990914017,
+        "p95": 0.013350000022910535,
+        "max": 0.060992199927568436
+      },
+      "commit_to_ack_submit_seconds": {
+        "samples": 687,
+        "p50": 0.00017239991575479507,
+        "p95": 0.00026469992008060217,
+        "max": 0.0006937999278306961
+      },
+      "receive_to_ack_submit_seconds": {
+        "samples": 687,
+        "p50": 0.00873410003259778,
+        "p95": 0.013559399987570941,
+        "max": 0.06115189997944981
+      },
+      "status": "AVAILABLE"
+    },
+    "checkpoints": {
+      "directory_exists": true,
+      "files": 35,
+      "bytes": 4612076,
+      "referenced_checkpoints": 1,
+      "missing_referenced": 0,
+      "outside_checkpoint_refs": 0,
+      "unreferenced_observed": 34,
+      "deletion_authorized": false,
+      "unparsed_json_cells": 0,
+      "invalid_referenced_json": 0,
+      "ok": true,
+      "note": "Read-only explicit references; filesystem/DB are non-atomic. No observed reference never authorizes deletion. New owned run starts with zero files; final count/bytes are its observed growth."
+    },
+    "consumption_latency": {
+      "scope": "same_host_publish_start_to_consumer_cursor_commit",
+      "publications": 687,
+      "consumptions": 684,
+      "valid_publications": 687,
+      "invalid": 0,
+      "failed_publications": 0,
+      "matched_unique": 684,
+      "acceptance_passed": false,
+      "unmatched_publications": 0,
+      "unmatched_consumptions": 0,
+      "duplicate_publications": 3,
+      "p50_seconds": 0.1754986000014469,
+      "p95_seconds": 0.44716260000132024,
+      "max_seconds": 1.986496499972418,
+      "note": "Same Windows host perf_counter domain, includes instrumentation. Unique IDs use first successful emission/commit; duplicate publications remain counted. Cursor commit is not event/window/UI/cloud completion; quarantine also commits a cursor.",
+      "status": "AVAILABLE"
+    }
+  },
+  "note": "Execution completion is not availability, fault assertions, latency or capacity acceptance.",
+  "elapsed_seconds": 274.15600000007544
+}

@@ -1,0 +1,168 @@
+{
+  "first_error": {
+    "started_at": "2026-11-21T11:56:48.338157+00:00",
+    "gap_seconds": 0.25,
+    "wall_start_gap_seconds": 0.266356,
+    "ended_at": "2026-11-21T11:56:48.510737+00:00",
+    "advance_seconds": 0.17199999990407377,
+    "cpu_seconds": 0.125,
+    "step_seconds": null,
+    "tick_seconds": null,
+    "error_type": "ValueError"
+  },
+  "first_error_full_chain_replays": [
+    {
+      "now": "2026-11-21T11:56:48.338157+00:00",
+      "end": "2026-11-21T11:56:46.168224+00:00",
+      "history_rows": 534,
+      "outcome": "overlapping flow intervals require explicit resolution",
+      "last_frame": {
+        "file": "basic_flow.py",
+        "line": 44
+      },
+      "offending_pair_in_window_refs": true
+    },
+    {
+      "now": "2026-11-21T11:56:48.338157+00:00",
+      "end": "2026-11-21T11:56:46.168224+00:00",
+      "history_rows": 534,
+      "outcome": "overlapping flow intervals require explicit resolution",
+      "last_frame": {
+        "file": "basic_flow.py",
+        "line": 44
+      },
+      "offending_pair_in_window_refs": true
+    },
+    {
+      "now": "2026-11-21T11:56:48.338157+00:00",
+      "end": "2026-11-21T11:56:46.168224+00:00",
+      "history_rows": 534,
+      "outcome": "overlapping flow intervals require explicit resolution",
+      "last_frame": {
+        "file": "basic_flow.py",
+        "line": 44
+      },
+      "offending_pair_in_window_refs": true
+    },
+    {
+      "now": "2026-11-21T11:56:48.338157+00:00",
+      "end": "2026-11-21T11:56:46.168224+00:00",
+      "history_rows": 534,
+      "outcome": "overlapping flow intervals require explicit resolution",
+      "last_frame": {
+        "file": "basic_flow.py",
+        "line": 44
+      },
+      "offending_pair_in_window_refs": true
+    },
+    {
+      "now": "2026-11-21T11:56:48.338157+00:00",
+      "end": "2026-11-21T11:56:46.168224+00:00",
+      "history_rows": 534,
+      "outcome": "overlapping flow intervals require explicit resolution",
+      "last_frame": {
+        "file": "basic_flow.py",
+        "line": 44
+      },
+      "offending_pair_in_window_refs": true
+    }
+  ],
+  "drop_one_conflicting_row_controls": [
+    {
+      "now": "2026-11-21T11:56:48.338157+00:00",
+      "end": "2026-11-21T11:56:46.168224+00:00",
+      "history_rows": 533,
+      "outcome": "PASS",
+      "last_frame": null,
+      "offending_pair_in_window_refs": true
+    },
+    {
+      "now": "2026-11-21T11:56:48.338157+00:00",
+      "end": "2026-11-21T11:56:46.168224+00:00",
+      "history_rows": 533,
+      "outcome": "PASS",
+      "last_frame": null,
+      "offending_pair_in_window_refs": true
+    }
+  ],
+  "interval_boundary_controls": [
+    {
+      "counterfactual": true,
+      "received_gap_seconds": 0.999999,
+      "results": [
+        "overlapping history",
+        "overlapping history",
+        "overlapping history",
+        "overlapping history",
+        "overlapping history",
+        "overlapping history",
+        "overlapping history",
+        "overlapping history",
+        "overlapping history",
+        "overlapping history"
+      ]
+    },
+    {
+      "counterfactual": true,
+      "received_gap_seconds": 1,
+      "results": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ]
+    },
+    {
+      "counterfactual": true,
+      "received_gap_seconds": 1.000001,
+      "results": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ]
+    }
+  ],
+  "retention_controls": [
+    {
+      "now": "2026-11-21T11:57:43.122285+00:00",
+      "end": "2026-11-21T11:57:40.905208+00:00",
+      "history_rows": 533,
+      "outcome": "overlapping history",
+      "last_frame": {
+        "file": "continuous.py",
+        "line": 47
+      },
+      "offending_pair_in_window_refs": false
+    },
+    {
+      "now": "2026-11-21T11:59:48.122285+00:00",
+      "end": "2026-11-21T11:59:45.592177+00:00",
+      "history_rows": 533,
+      "outcome": "PASS",
+      "last_frame": null,
+      "offending_pair_in_window_refs": false
+    }
+  ],
+  "error_cycles": 1555,
+  "code_sha256": {
+    "spikes/SP-03-features/src/continuous.py": "e0ffc16f6a36870ffa34cfdaf0331700970483f40b3ac58ab24699b1e7e4181d",
+    "spikes/SP-03-features/src/engine.py": "8c2ab28d583e4b9c24bd6cfcf39398efb7f7be6a75f119577b0fafdc2a1908bb",
+    "spikes/C-business/online.py": "fa1717e0251ed67df96666561d8101c32b7f18eb7a04737528d390e85098f4b7",
+    "spikes/C-business/mqtt_journal.py": "6b912299a3a3774d2a49b2b344033247df22aeddbeae30994bf34a0f81e10094",
+    "spikes/SP-02/src/core.py": "bf22abc24016ffb68f0cd4f20eab7125ace80d92991e53cbfeb5bacf9e6c246c"
+  },
+  "scope": "original immutable Journal; original code; no persistent writes; counterfactual controls only in memory"
+}

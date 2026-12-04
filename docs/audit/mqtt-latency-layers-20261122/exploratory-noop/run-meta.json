@@ -1,0 +1,33 @@
+{
+  "callback_mode": "noop",
+  "prefill_rows": 0,
+  "messages": 120,
+  "interval": 0.3333333333333333,
+  "broker_sha256": "daa688dbc3685890999084da72f98ea0fae9557f7544a2cb96b44ef46563f2a2",
+  "cli_sha256": "424db935f51d64e668b44b069caafdafbb6eda21963d1895b472387b39d674dd",
+  "probe_sha256": "69506dcf40deebaddc1fe331727e53598b68eb41a6971145d103834ed143e42f",
+  "power_request": {
+    "requested": true,
+    "restored": true,
+    "previous_state": 2147483648,
+    "scope": "thread lifetime; no display or persistent power-plan change"
+  },
+  "children": [
+    {
+      "name": "broker",
+      "pid": 50984,
+      "exit_code": 1
+    },
+    {
+      "name": "subscriber",
+      "pid": 40288,
+      "exit_code": 0
+    },
+    {
+      "name": "publisher",
+      "pid": 21248,
+      "exit_code": 0
+    }
+  ],
+  "product_acceptance": false
+}

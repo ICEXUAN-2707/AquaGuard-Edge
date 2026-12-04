@@ -1,0 +1,9 @@
+{
+  "pid": 34892,
+  "started_utc": "2026-11-22T03:28:02.420887+00:00",
+  "estimated_end_utc": "2026-11-22T04:31:35.420887+00:00",
+  "revision": "5afa413430a6c53015d50a49de96ae6560931b9e",
+  "result": "D:\\\u9ad8ice\uff08\u5927\u5b66\u7248\uff09\\2026-2027 \u5927\u4e8c\\10\u6708\u534e\u4e3aICT\u5b9e\u8df5\u8d5b\\.mqtt-temporal-validation-20261122\\.local\\hour-run\\result.json",
+  "budget_scope": "D:\\\u9ad8ice\uff08\u5927\u5b66\u7248\uff09\\2026-2027 \u5927\u4e8c\\10\u6708\u534e\u4e3aICT\u5b9e\u8df5\u8d5b\\.mqtt-temporal-validation-20261122\\.local\\hour-budget-scope.json",
+  "status": "STARTED_NOT_ACCEPTED"
+}

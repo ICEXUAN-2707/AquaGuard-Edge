@@ -1,0 +1,26 @@
+{
+  "scope": "accelerated read-only replay; 0.5-second virtual scheduler; not a real-time hour test",
+  "revision": "5afa413430a6c53015d50a49de96ae6560931b9e",
+  "original_normal_samples": 720,
+  "original_status_counts": {
+    "200": 584,
+    "503": 136
+  },
+  "fixed_status_counts": {
+    "200": 720
+  },
+  "flow_state_counts": {
+    "active": 717,
+    "unknown": 3
+  },
+  "quarantined_observations": 10,
+  "audited_windows": 711,
+  "duplicate_open_groups": 0,
+  "errors": [],
+  "journal_sha256_before": "73af7094039f7745bf74491f89aa5ccd6f12db9c3fe8110e43ef52f4cfa2b15d",
+  "journal_sha256_after": "73af7094039f7745bf74491f89aa5ccd6f12db9c3fe8110e43ef52f4cfa2b15d",
+  "raw_journal_unchanged": true,
+  "elapsed_wall_seconds": 800.640999999945,
+  "acceptance_passed": false,
+  "long_run_acceptance": false
+}

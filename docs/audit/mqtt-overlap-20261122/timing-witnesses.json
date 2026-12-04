@@ -1,0 +1,722 @@
+[
+  {
+    "observation_id": "8bdb329739c8432a7ae3cb75f7de8b68a66e7e14f0579f6a0f6ce3888f835c30",
+    "wire": {
+      "schema_version": "1.1",
+      "device_id": "demo01",
+      "sensor_type": "flow",
+      "boot_id": "afd7c0a1a08f4891b67bfce3310833f5",
+      "seq": 956,
+      "uptime_ms": 956000,
+      "event_time": null,
+      "time_basis": "RECEIVED_FALLBACK",
+      "value": {
+        "pulse_count": 2,
+        "interval_ms": 1000,
+        "estimated_lpm": 0.2,
+        "calibration_id": "simulation-only"
+      },
+      "quality": "valid",
+      "source": "simulation",
+      "observation_id": "8bdb329739c8432a7ae3cb75f7de8b68a66e7e14f0579f6a0f6ce3888f835c30"
+    },
+    "normalized": {
+      "schema_version": "1.1",
+      "observation_id": "8bdb329739c8432a7ae3cb75f7de8b68a66e7e14f0579f6a0f6ce3888f835c30",
+      "device_id": "demo01",
+      "sensor_type": "flow",
+      "boot_id": "afd7c0a1a08f4891b67bfce3310833f5",
+      "seq": 956,
+      "uptime_ms": 956000,
+      "event_time": null,
+      "received_at": "2026-11-21T11:56:42.125431Z",
+      "time_basis": "RECEIVED_FALLBACK",
+      "value": {
+        "pulse_count": 2,
+        "interval_ms": 1000,
+        "estimated_lpm": 0.2,
+        "calibration_id": "simulation-only"
+      },
+      "quality": "valid",
+      "source": "simulation"
+    },
+    "publisher_timing": {
+      "scope": "publish_attempt",
+      "observation_id": "8bdb329739c8432a7ae3cb75f7de8b68a66e7e14f0579f6a0f6ce3888f835c30",
+      "publish_start": 855068.5324985,
+      "puback_returned": true
+    },
+    "subscriber_timing": {
+      "scope": "subscriber_commit_ack_submission",
+      "mid": 2869,
+      "qos": 1,
+      "commit_returned": true,
+      "ack_submitted": true,
+      "broker_ack_confirmed": null,
+      "started_monotonic": 855068.5488383,
+      "observation_id": "8bdb329739c8432a7ae3cb75f7de8b68a66e7e14f0579f6a0f6ce3888f835c30",
+      "boot_id": "afd7c0a1a08f4891b67bfce3310833f5",
+      "seq": 956,
+      "device_id": "demo01",
+      "sensor_type": "flow",
+      "storage_started_monotonic": 855068.549092,
+      "commit_monotonic": 855068.5812543,
+      "classification": "new",
+      "storage_seconds": 0.03216229996178299,
+      "receive_to_commit_seconds": 0.03241599991451949,
+      "ack_call_monotonic": 855068.5812608,
+      "ack_return_monotonic": 855068.5814532,
+      "commit_to_ack_submit_seconds": 0.00019890000112354755,
+      "receive_to_ack_submit_seconds": 0.032614899915643036,
+      "utc": "2026-11-21T11:56:42.158299+00:00"
+    }
+  },
+  {
+    "observation_id": "3faecfacfa46962bbdb7eb1b7094eb26cf49086e07bdaedea2067dee6932dd3a",
+    "wire": {
+      "schema_version": "1.1",
+      "device_id": "demo01",
+      "sensor_type": "flow",
+      "boot_id": "afd7c0a1a08f4891b67bfce3310833f5",
+      "seq": 957,
+      "uptime_ms": 957000,
+      "event_time": null,
+      "time_basis": "RECEIVED_FALLBACK",
+      "value": {
+        "pulse_count": 2,
+        "interval_ms": 1000,
+        "estimated_lpm": 0.2,
+        "calibration_id": "simulation-only"
+      },
+      "quality": "valid",
+      "source": "simulation",
+      "observation_id": "3faecfacfa46962bbdb7eb1b7094eb26cf49086e07bdaedea2067dee6932dd3a"
+    },
+    "normalized": {
+      "schema_version": "1.1",
+      "observation_id": "3faecfacfa46962bbdb7eb1b7094eb26cf49086e07bdaedea2067dee6932dd3a",
+      "device_id": "demo01",
+      "sensor_type": "flow",
+      "boot_id": "afd7c0a1a08f4891b67bfce3310833f5",
+      "seq": 957,
+      "uptime_ms": 957000,
+      "event_time": null,
+      "received_at": "2026-11-21T11:56:43.122285Z",
+      "time_basis": "RECEIVED_FALLBACK",
+      "value": {
+        "pulse_count": 2,
+        "interval_ms": 1000,
+        "estimated_lpm": 0.2,
+        "calibration_id": "simulation-only"
+      },
+      "quality": "valid",
+      "source": "simulation"
+    },
+    "publisher_timing": {
+      "scope": "publish_attempt",
+      "observation_id": "3faecfacfa46962bbdb7eb1b7094eb26cf49086e07bdaedea2067dee6932dd3a",
+      "publish_start": 855069.5445857,
+      "puback_returned": true
+    },
+    "subscriber_timing": {
+      "scope": "subscriber_commit_ack_submission",
+      "mid": 2872,
+      "qos": 1,
+      "commit_returned": true,
+      "ack_submitted": true,
+      "broker_ack_confirmed": null,
+      "started_monotonic": 855069.5459427,
+      "observation_id": "3faecfacfa46962bbdb7eb1b7094eb26cf49086e07bdaedea2067dee6932dd3a",
+      "boot_id": "afd7c0a1a08f4891b67bfce3310833f5",
+      "seq": 957,
+      "device_id": "demo01",
+      "sensor_type": "flow",
+      "storage_started_monotonic": 855069.5462123,
+      "commit_monotonic": 855069.5789469,
+      "classification": "new",
+      "storage_seconds": 0.03273460001219064,
+      "receive_to_commit_seconds": 0.03300419996958226,
+      "ack_call_monotonic": 855069.5789537,
+      "ack_return_monotonic": 855069.5791308,
+      "commit_to_ack_submit_seconds": 0.00018390000332146883,
+      "receive_to_ack_submit_seconds": 0.03318809997290373,
+      "utc": "2026-11-21T11:56:43.156289+00:00"
+    }
+  },
+  {
+    "observation_id": "fd49e36722a4b18c125cf76211f79bb755024aa39c40d199587a310f52a7b683",
+    "wire": {
+      "schema_version": "1.1",
+      "device_id": "demo01",
+      "sensor_type": "flow",
+      "boot_id": "afd7c0a1a08f4891b67bfce3310833f5",
+      "seq": 1375,
+      "uptime_ms": 1375000,
+      "event_time": null,
+      "time_basis": "RECEIVED_FALLBACK",
+      "value": {
+        "pulse_count": 2,
+        "interval_ms": 1000,
+        "estimated_lpm": 0.2,
+        "calibration_id": "simulation-only"
+      },
+      "quality": "valid",
+      "source": "simulation",
+      "observation_id": "fd49e36722a4b18c125cf76211f79bb755024aa39c40d199587a310f52a7b683"
+    },
+    "normalized": {
+      "schema_version": "1.1",
+      "observation_id": "fd49e36722a4b18c125cf76211f79bb755024aa39c40d199587a310f52a7b683",
+      "device_id": "demo01",
+      "sensor_type": "flow",
+      "boot_id": "afd7c0a1a08f4891b67bfce3310833f5",
+      "seq": 1375,
+      "uptime_ms": 1375000,
+      "event_time": null,
+      "received_at": "2026-11-21T12:03:46.408919Z",
+      "time_basis": "RECEIVED_FALLBACK",
+      "value": {
+        "pulse_count": 2,
+        "interval_ms": 1000,
+        "estimated_lpm": 0.2,
+        "calibration_id": "simulation-only"
+      },
+      "quality": "valid",
+      "source": "simulation"
+    },
+    "publisher_timing": {
+      "scope": "publish_attempt",
+      "observation_id": "fd49e36722a4b18c125cf76211f79bb755024aa39c40d199587a310f52a7b683",
+      "publish_start": 855492.8192045,
+      "puback_returned": true
+    },
+    "subscriber_timing": {
+      "scope": "subscriber_commit_ack_submission",
+      "mid": 4126,
+      "qos": 1,
+      "commit_returned": true,
+      "ack_submitted": true,
+      "broker_ack_confirmed": null,
+      "started_monotonic": 855492.8325332,
+      "observation_id": "fd49e36722a4b18c125cf76211f79bb755024aa39c40d199587a310f52a7b683",
+      "boot_id": "afd7c0a1a08f4891b67bfce3310833f5",
+      "seq": 1375,
+      "device_id": "demo01",
+      "sensor_type": "flow",
+      "storage_started_monotonic": 855492.8328068,
+      "commit_monotonic": 855492.8802062,
+      "classification": "new",
+      "storage_seconds": 0.04739939991850406,
+      "receive_to_commit_seconds": 0.04767299990635365,
+      "ack_call_monotonic": 855492.880213,
+      "ack_return_monotonic": 855492.8803845,
+      "commit_to_ack_submit_seconds": 0.00017830007709562778,
+      "receive_to_ack_submit_seconds": 0.04785129998344928,
+      "utc": "2026-11-21T12:03:46.457481+00:00"
+    }
+  },
+  {
+    "observation_id": "eecf0acccea5874e3061fab6e8206a2546aad1dc811e2fd4839e96ffbee6cbed",
+    "wire": {
+      "schema_version": "1.1",
+      "device_id": "demo01",
+      "sensor_type": "flow",
+      "boot_id": "afd7c0a1a08f4891b67bfce3310833f5",
+      "seq": 1376,
+      "uptime_ms": 1376000,
+      "event_time": null,
+      "time_basis": "RECEIVED_FALLBACK",
+      "value": {
+        "pulse_count": 2,
+        "interval_ms": 1000,
+        "estimated_lpm": 0.2,
+        "calibration_id": "simulation-only"
+      },
+      "quality": "valid",
+      "source": "simulation",
+      "observation_id": "eecf0acccea5874e3061fab6e8206a2546aad1dc811e2fd4839e96ffbee6cbed"
+    },
+    "normalized": {
+      "schema_version": "1.1",
+      "observation_id": "eecf0acccea5874e3061fab6e8206a2546aad1dc811e2fd4839e96ffbee6cbed",
+      "device_id": "demo01",
+      "sensor_type": "flow",
+      "boot_id": "afd7c0a1a08f4891b67bfce3310833f5",
+      "seq": 1376,
+      "uptime_ms": 1376000,
+      "event_time": null,
+      "received_at": "2026-11-21T12:03:47.406263Z",
+      "time_basis": "RECEIVED_FALLBACK",
+      "value": {
+        "pulse_count": 2,
+        "interval_ms": 1000,
+        "estimated_lpm": 0.2,
+        "calibration_id": "simulation-only"
+      },
+      "quality": "valid",
+      "source": "simulation"
+    },
+    "publisher_timing": {
+      "scope": "publish_attempt",
+      "observation_id": "eecf0acccea5874e3061fab6e8206a2546aad1dc811e2fd4839e96ffbee6cbed",
+      "publish_start": 855493.8285343,
+      "puback_returned": true
+    },
+    "subscriber_timing": {
+      "scope": "subscriber_commit_ack_submission",
+      "mid": 4129,
+      "qos": 1,
+      "commit_returned": true,
+      "ack_submitted": true,
+      "broker_ack_confirmed": null,
+      "started_monotonic": 855493.8299746,
+      "observation_id": "eecf0acccea5874e3061fab6e8206a2546aad1dc811e2fd4839e96ffbee6cbed",
+      "boot_id": "afd7c0a1a08f4891b67bfce3310833f5",
+      "seq": 1376,
+      "device_id": "demo01",
+      "sensor_type": "flow",
+      "storage_started_monotonic": 855493.830225,
+      "commit_monotonic": 855493.8918844,
+      "classification": "new",
+      "storage_seconds": 0.061659400002099574,
+      "receive_to_commit_seconds": 0.061909800046123564,
+      "ack_call_monotonic": 855493.8918923,
+      "ack_return_monotonic": 855493.8920719,
+      "commit_to_ack_submit_seconds": 0.00018749991431832314,
+      "receive_to_ack_submit_seconds": 0.06209729996044189,
+      "utc": "2026-11-21T12:03:47.469014+00:00"
+    }
+  },
+  {
+    "observation_id": "543e9e570008853fa60c3fc87291950f2a014db91cfed96d7b4146718e686d29",
+    "wire": {
+      "schema_version": "1.1",
+      "device_id": "demo01",
+      "sensor_type": "flow",
+      "boot_id": "afd7c0a1a08f4891b67bfce3310833f5",
+      "seq": 1484,
+      "uptime_ms": 1484000,
+      "event_time": null,
+      "time_basis": "RECEIVED_FALLBACK",
+      "value": {
+        "pulse_count": 2,
+        "interval_ms": 1000,
+        "estimated_lpm": 0.2,
+        "calibration_id": "simulation-only"
+      },
+      "quality": "valid",
+      "source": "simulation",
+      "observation_id": "543e9e570008853fa60c3fc87291950f2a014db91cfed96d7b4146718e686d29"
+    },
+    "normalized": {
+      "schema_version": "1.1",
+      "observation_id": "543e9e570008853fa60c3fc87291950f2a014db91cfed96d7b4146718e686d29",
+      "device_id": "demo01",
+      "sensor_type": "flow",
+      "boot_id": "afd7c0a1a08f4891b67bfce3310833f5",
+      "seq": 1484,
+      "uptime_ms": 1484000,
+      "event_time": null,
+      "received_at": "2026-11-21T12:05:37.032551Z",
+      "time_basis": "RECEIVED_FALLBACK",
+      "value": {
+        "pulse_count": 2,
+        "interval_ms": 1000,
+        "estimated_lpm": 0.2,
+        "calibration_id": "simulation-only"
+      },
+      "quality": "valid",
+      "source": "simulation"
+    },
+    "publisher_timing": {
+      "scope": "publish_attempt",
+      "observation_id": "543e9e570008853fa60c3fc87291950f2a014db91cfed96d7b4146718e686d29",
+      "publish_start": 855603.4373837,
+      "puback_returned": true
+    },
+    "subscriber_timing": {
+      "scope": "subscriber_commit_ack_submission",
+      "mid": 4453,
+      "qos": 1,
+      "commit_returned": true,
+      "ack_submitted": true,
+      "broker_ack_confirmed": null,
+      "started_monotonic": 855603.4559709,
+      "observation_id": "543e9e570008853fa60c3fc87291950f2a014db91cfed96d7b4146718e686d29",
+      "boot_id": "afd7c0a1a08f4891b67bfce3310833f5",
+      "seq": 1484,
+      "device_id": "demo01",
+      "sensor_type": "flow",
+      "storage_started_monotonic": 855603.4562183,
+      "commit_monotonic": 855603.5085901,
+      "classification": "new",
+      "storage_seconds": 0.0523717999458313,
+      "receive_to_commit_seconds": 0.05261919996701181,
+      "ack_call_monotonic": 855603.5085969,
+      "ack_return_monotonic": 855603.5087685,
+      "commit_to_ack_submit_seconds": 0.0001783999614417553,
+      "receive_to_ack_submit_seconds": 0.052797599928453565,
+      "utc": "2026-11-21T12:05:37.085452+00:00"
+    }
+  },
+  {
+    "observation_id": "969c4abd01bf9cecb1599baa6d6247cec773dbba3fc786b860a5fac78d522114",
+    "wire": {
+      "schema_version": "1.1",
+      "device_id": "demo01",
+      "sensor_type": "flow",
+      "boot_id": "afd7c0a1a08f4891b67bfce3310833f5",
+      "seq": 1485,
+      "uptime_ms": 1485000,
+      "event_time": null,
+      "time_basis": "RECEIVED_FALLBACK",
+      "value": {
+        "pulse_count": 2,
+        "interval_ms": 1000,
+        "estimated_lpm": 0.2,
+        "calibration_id": "simulation-only"
+      },
+      "quality": "valid",
+      "source": "simulation",
+      "observation_id": "969c4abd01bf9cecb1599baa6d6247cec773dbba3fc786b860a5fac78d522114"
+    },
+    "normalized": {
+      "schema_version": "1.1",
+      "observation_id": "969c4abd01bf9cecb1599baa6d6247cec773dbba3fc786b860a5fac78d522114",
+      "device_id": "demo01",
+      "sensor_type": "flow",
+      "boot_id": "afd7c0a1a08f4891b67bfce3310833f5",
+      "seq": 1485,
+      "uptime_ms": 1485000,
+      "event_time": null,
+      "received_at": "2026-11-21T12:05:38.027996Z",
+      "time_basis": "RECEIVED_FALLBACK",
+      "value": {
+        "pulse_count": 2,
+        "interval_ms": 1000,
+        "estimated_lpm": 0.2,
+        "calibration_id": "simulation-only"
+      },
+      "quality": "valid",
+      "source": "simulation"
+    },
+    "publisher_timing": {
+      "scope": "publish_attempt",
+      "observation_id": "969c4abd01bf9cecb1599baa6d6247cec773dbba3fc786b860a5fac78d522114",
+      "publish_start": 855604.4503245,
+      "puback_returned": true
+    },
+    "subscriber_timing": {
+      "scope": "subscriber_commit_ack_submission",
+      "mid": 4456,
+      "qos": 1,
+      "commit_returned": true,
+      "ack_submitted": true,
+      "broker_ack_confirmed": null,
+      "started_monotonic": 855604.4518166,
+      "observation_id": "969c4abd01bf9cecb1599baa6d6247cec773dbba3fc786b860a5fac78d522114",
+      "boot_id": "afd7c0a1a08f4891b67bfce3310833f5",
+      "seq": 1485,
+      "device_id": "demo01",
+      "sensor_type": "flow",
+      "storage_started_monotonic": 855604.4520648,
+      "commit_monotonic": 855604.5039508,
+      "classification": "new",
+      "storage_seconds": 0.05188600008841604,
+      "receive_to_commit_seconds": 0.05213419999927282,
+      "ack_call_monotonic": 855604.5039576,
+      "ack_return_monotonic": 855604.5041546,
+      "commit_to_ack_submit_seconds": 0.00020379992201924324,
+      "receive_to_ack_submit_seconds": 0.05233799992129207,
+      "utc": "2026-11-21T12:05:38.081452+00:00"
+    }
+  },
+  {
+    "observation_id": "e9a67c55f1c9e3439dc72a4aa771baaad6621b76e715f3572acade034f910557",
+    "wire": {
+      "schema_version": "1.1",
+      "device_id": "demo01",
+      "sensor_type": "flow",
+      "boot_id": "afd7c0a1a08f4891b67bfce3310833f5",
+      "seq": 2280,
+      "uptime_ms": 2280000,
+      "event_time": null,
+      "time_basis": "RECEIVED_FALLBACK",
+      "value": {
+        "pulse_count": 2,
+        "interval_ms": 1000,
+        "estimated_lpm": 0.2,
+        "calibration_id": "simulation-only"
+      },
+      "quality": "valid",
+      "source": "simulation",
+      "observation_id": "e9a67c55f1c9e3439dc72a4aa771baaad6621b76e715f3572acade034f910557"
+    },
+    "normalized": {
+      "schema_version": "1.1",
+      "observation_id": "e9a67c55f1c9e3439dc72a4aa771baaad6621b76e715f3572acade034f910557",
+      "device_id": "demo01",
+      "sensor_type": "flow",
+      "boot_id": "afd7c0a1a08f4891b67bfce3310833f5",
+      "seq": 2280,
+      "uptime_ms": 2280000,
+      "event_time": null,
+      "received_at": "2026-11-21T12:19:02.903445Z",
+      "time_basis": "RECEIVED_FALLBACK",
+      "value": {
+        "pulse_count": 2,
+        "interval_ms": 1000,
+        "estimated_lpm": 0.2,
+        "calibration_id": "simulation-only"
+      },
+      "quality": "valid",
+      "source": "simulation"
+    },
+    "publisher_timing": {
+      "scope": "publish_attempt",
+      "observation_id": "e9a67c55f1c9e3439dc72a4aa771baaad6621b76e715f3572acade034f910557",
+      "publish_start": 856409.3131924,
+      "puback_returned": true
+    },
+    "subscriber_timing": {
+      "scope": "subscriber_commit_ack_submission",
+      "mid": 6841,
+      "qos": 1,
+      "commit_returned": true,
+      "ack_submitted": true,
+      "broker_ack_confirmed": null,
+      "started_monotonic": 856409.3268319,
+      "observation_id": "e9a67c55f1c9e3439dc72a4aa771baaad6621b76e715f3572acade034f910557",
+      "boot_id": "afd7c0a1a08f4891b67bfce3310833f5",
+      "seq": 2280,
+      "device_id": "demo01",
+      "sensor_type": "flow",
+      "storage_started_monotonic": 856409.3270801,
+      "commit_monotonic": 856409.4039048,
+      "classification": "new",
+      "storage_seconds": 0.07682469999417663,
+      "receive_to_commit_seconds": 0.07707289990503341,
+      "ack_call_monotonic": 856409.4039125,
+      "ack_return_monotonic": 856409.4041219,
+      "commit_to_ack_submit_seconds": 0.00021710002329200506,
+      "receive_to_ack_submit_seconds": 0.07728999992832541,
+      "utc": "2026-11-21T12:19:02.982149+00:00"
+    }
+  },
+  {
+    "observation_id": "7f381e6d06dee1908a7e57c160890ea30a4aea058a9a19968be17587fad488e0",
+    "wire": {
+      "schema_version": "1.1",
+      "device_id": "demo01",
+      "sensor_type": "flow",
+      "boot_id": "afd7c0a1a08f4891b67bfce3310833f5",
+      "seq": 2281,
+      "uptime_ms": 2281000,
+      "event_time": null,
+      "time_basis": "RECEIVED_FALLBACK",
+      "value": {
+        "pulse_count": 2,
+        "interval_ms": 1000,
+        "estimated_lpm": 0.2,
+        "calibration_id": "simulation-only"
+      },
+      "quality": "valid",
+      "source": "simulation",
+      "observation_id": "7f381e6d06dee1908a7e57c160890ea30a4aea058a9a19968be17587fad488e0"
+    },
+    "normalized": {
+      "schema_version": "1.1",
+      "observation_id": "7f381e6d06dee1908a7e57c160890ea30a4aea058a9a19968be17587fad488e0",
+      "device_id": "demo01",
+      "sensor_type": "flow",
+      "boot_id": "afd7c0a1a08f4891b67bfce3310833f5",
+      "seq": 2281,
+      "uptime_ms": 2281000,
+      "event_time": null,
+      "received_at": "2026-11-21T12:19:03.899763Z",
+      "time_basis": "RECEIVED_FALLBACK",
+      "value": {
+        "pulse_count": 2,
+        "interval_ms": 1000,
+        "estimated_lpm": 0.2,
+        "calibration_id": "simulation-only"
+      },
+      "quality": "valid",
+      "source": "simulation"
+    },
+    "publisher_timing": {
+      "scope": "publish_attempt",
+      "observation_id": "7f381e6d06dee1908a7e57c160890ea30a4aea058a9a19968be17587fad488e0",
+      "publish_start": 856410.3215131,
+      "puback_returned": true
+    },
+    "subscriber_timing": {
+      "scope": "subscriber_commit_ack_submission",
+      "mid": 6844,
+      "qos": 1,
+      "commit_returned": true,
+      "ack_submitted": true,
+      "broker_ack_confirmed": null,
+      "started_monotonic": 856410.3228171,
+      "observation_id": "7f381e6d06dee1908a7e57c160890ea30a4aea058a9a19968be17587fad488e0",
+      "boot_id": "afd7c0a1a08f4891b67bfce3310833f5",
+      "seq": 2281,
+      "device_id": "demo01",
+      "sensor_type": "flow",
+      "storage_started_monotonic": 856410.3230489,
+      "commit_monotonic": 856410.3935112,
+      "classification": "new",
+      "storage_seconds": 0.07046229997649789,
+      "receive_to_commit_seconds": 0.07069409999530762,
+      "ack_call_monotonic": 856410.3935178,
+      "ack_return_monotonic": 856410.3936997,
+      "commit_to_ack_submit_seconds": 0.00018850003834813833,
+      "receive_to_ack_submit_seconds": 0.07088260003365576,
+      "utc": "2026-11-21T12:19:03.970968+00:00"
+    }
+  },
+  {
+    "observation_id": "6cd87305f20978146a0a77589dda7992879839c5ace367108175c33f2d4009fc",
+    "wire": {
+      "schema_version": "1.1",
+      "device_id": "demo01",
+      "sensor_type": "flow",
+      "boot_id": "afd7c0a1a08f4891b67bfce3310833f5",
+      "seq": 3532,
+      "uptime_ms": 3532000,
+      "event_time": null,
+      "time_basis": "RECEIVED_FALLBACK",
+      "value": {
+        "pulse_count": 2,
+        "interval_ms": 1000,
+        "estimated_lpm": 0.2,
+        "calibration_id": "simulation-only"
+      },
+      "quality": "valid",
+      "source": "simulation",
+      "observation_id": "6cd87305f20978146a0a77589dda7992879839c5ace367108175c33f2d4009fc"
+    },
+    "normalized": {
+      "schema_version": "1.1",
+      "observation_id": "6cd87305f20978146a0a77589dda7992879839c5ace367108175c33f2d4009fc",
+      "device_id": "demo01",
+      "sensor_type": "flow",
+      "boot_id": "afd7c0a1a08f4891b67bfce3310833f5",
+      "seq": 3532,
+      "uptime_ms": 3532000,
+      "event_time": null,
+      "received_at": "2026-11-21T12:40:10.204175Z",
+      "time_basis": "RECEIVED_FALLBACK",
+      "value": {
+        "pulse_count": 2,
+        "interval_ms": 1000,
+        "estimated_lpm": 0.2,
+        "calibration_id": "simulation-only"
+      },
+      "quality": "valid",
+      "source": "simulation"
+    },
+    "publisher_timing": {
+      "scope": "publish_attempt",
+      "observation_id": "6cd87305f20978146a0a77589dda7992879839c5ace367108175c33f2d4009fc",
+      "publish_start": 857676.6106672,
+      "puback_returned": true
+    },
+    "subscriber_timing": {
+      "scope": "subscriber_commit_ack_submission",
+      "mid": 10597,
+      "qos": 1,
+      "commit_returned": true,
+      "ack_submitted": true,
+      "broker_ack_confirmed": null,
+      "started_monotonic": 857676.6279964,
+      "observation_id": "6cd87305f20978146a0a77589dda7992879839c5ace367108175c33f2d4009fc",
+      "boot_id": "afd7c0a1a08f4891b67bfce3310833f5",
+      "seq": 3532,
+      "device_id": "demo01",
+      "sensor_type": "flow",
+      "storage_started_monotonic": 857676.6282495,
+      "commit_monotonic": 857676.7445114,
+      "classification": "new",
+      "storage_seconds": 0.11626190005335957,
+      "receive_to_commit_seconds": 0.11651500000152737,
+      "ack_call_monotonic": 857676.7445179,
+      "ack_return_monotonic": 857676.744695,
+      "commit_to_ack_submit_seconds": 0.00018360000103712082,
+      "receive_to_ack_submit_seconds": 0.11669860000256449,
+      "utc": "2026-11-21T12:40:10.322463+00:00"
+    }
+  },
+  {
+    "observation_id": "8c20c88be2de5f70b6151b515d1b15b692a9d24c5416ebb8ed4605dba9773048",
+    "wire": {
+      "schema_version": "1.1",
+      "device_id": "demo01",
+      "sensor_type": "flow",
+      "boot_id": "afd7c0a1a08f4891b67bfce3310833f5",
+      "seq": 3533,
+      "uptime_ms": 3533000,
+      "event_time": null,
+      "time_basis": "RECEIVED_FALLBACK",
+      "value": {
+        "pulse_count": 2,
+        "interval_ms": 1000,
+        "estimated_lpm": 0.2,
+        "calibration_id": "simulation-only"
+      },
+      "quality": "valid",
+      "source": "simulation",
+      "observation_id": "8c20c88be2de5f70b6151b515d1b15b692a9d24c5416ebb8ed4605dba9773048"
+    },
+    "normalized": {
+      "schema_version": "1.1",
+      "observation_id": "8c20c88be2de5f70b6151b515d1b15b692a9d24c5416ebb8ed4605dba9773048",
+      "device_id": "demo01",
+      "sensor_type": "flow",
+      "boot_id": "afd7c0a1a08f4891b67bfce3310833f5",
+      "seq": 3533,
+      "uptime_ms": 3533000,
+      "event_time": null,
+      "received_at": "2026-11-21T12:40:11.201550Z",
+      "time_basis": "RECEIVED_FALLBACK",
+      "value": {
+        "pulse_count": 2,
+        "interval_ms": 1000,
+        "estimated_lpm": 0.2,
+        "calibration_id": "simulation-only"
+      },
+      "quality": "valid",
+      "source": "simulation"
+    },
+    "publisher_timing": {
+      "scope": "publish_attempt",
+      "observation_id": "8c20c88be2de5f70b6151b515d1b15b692a9d24c5416ebb8ed4605dba9773048",
+      "publish_start": 857677.6239318,
+      "puback_returned": true
+    },
+    "subscriber_timing": {
+      "scope": "subscriber_commit_ack_submission",
+      "mid": 10600,
+      "qos": 1,
+      "commit_returned": true,
+      "ack_submitted": true,
+      "broker_ack_confirmed": null,
+      "started_monotonic": 857677.6254133,
+      "observation_id": "8c20c88be2de5f70b6151b515d1b15b692a9d24c5416ebb8ed4605dba9773048",
+      "boot_id": "afd7c0a1a08f4891b67bfce3310833f5",
+      "seq": 3533,
+      "device_id": "demo01",
+      "sensor_type": "flow",
+      "storage_started_monotonic": 857677.6256605,
+      "commit_monotonic": 857677.7499657,
+      "classification": "new",
+      "storage_seconds": 0.12430519994813949,
+      "receive_to_commit_seconds": 0.1245523999677971,
+      "ack_call_monotonic": 857677.749972,
+      "ack_return_monotonic": 857677.7501374,
+      "commit_to_ack_submit_seconds": 0.00017170002683997154,
+      "receive_to_ack_submit_seconds": 0.12472409999463707,
+      "utc": "2026-11-21T12:40:11.328022+00:00"
+    }
+  }
+]

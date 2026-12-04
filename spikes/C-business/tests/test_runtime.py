@@ -137,3 +137,21 @@ def test_timer_failure_is_visible_and_shutdown_finishes(tmp_path,monkeypatch):
     asyncio.run(exercise())
     status,body=http(app,"GET","/health")
     assert status==503 and body==dict(status="degraded",prototype_only=True)
+
+
+def test_analysis_failure_still_expires_water_and_preserves_degraded_health(tmp_path,monkeypatch):
+    from datetime import datetime,timedelta,timezone
+    import online
+    path=tmp_path/'demo.sqlite';event=runtime.seed(path,ttl_seconds=1,clear_seconds=2)
+    future=(datetime.now(timezone.utc)+timedelta(seconds=2)).isoformat()
+    class BrokenAnalysis:
+        def __init__(self,*args,**kwargs):pass
+        def step(self,now):raise ValueError('analysis failed')
+    monkeypatch.setattr(online,'Simulation',BrokenAnalysis)
+    app=runtime.build(path,token=TOKEN,cursor_key=b'x'*32,simulate=True,clock=lambda:future)
+    async def exercise():
+        async with app.router.lifespan_context(app):
+            assert app.state.timer_error
+            assert Store(path).detail(event)['event']['physical_status']=='UNKNOWN'
+    asyncio.run(exercise())
+    assert http(app,'GET','/health')[0]==503

@@ -1,0 +1,13 @@
+{
+  "journal_classifications": {
+    "new": 10765
+  },
+  "flow_interval_ms_counts": {
+    "1000": 3589
+  },
+  "min_publisher_flow_gap_seconds": 1.007117500063032,
+  "publisher_flow_gaps_below_one_second": 0,
+  "max_pair_wall_vs_monotonic_difference_seconds": 0.00040070003207770544,
+  "wire_consistency": true,
+  "same_boot_and_consecutive_seq": true
+}

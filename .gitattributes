@@ -54,3 +54,11 @@ docs/audit/p2-stack-preservation-20261118/** -text whitespace=cr-at-eol,-blank-a
 docs/audit/pr12-diagnostics-review-20261117/** -text whitespace=cr-at-eol
 docs/audit/checkpoint-cache-v1-20261119/** -text whitespace=cr-at-eol
 docs/audit/pr12-tools-20261119/** -text whitespace=cr-at-eol
+
+# MQTT investigations bind raw fixture/log bytes with SHA256 manifests.
+docs/audit/mqtt-pilot-20261121/** -text whitespace=cr-at-eol,-blank-at-eol
+docs/audit/mqtt-hour-20261121/** -text whitespace=cr-at-eol,-blank-at-eol
+docs/audit/mqtt-overlap-20261122/** -text whitespace=cr-at-eol,-blank-at-eol
+docs/audit/mqtt-latency-layers-20261122/** -text whitespace=cr-at-eol,-blank-at-eol
+
+docs/audit/mqtt-temporal-fix-20261122/** -text whitespace=cr-at-eol,-blank-at-eol

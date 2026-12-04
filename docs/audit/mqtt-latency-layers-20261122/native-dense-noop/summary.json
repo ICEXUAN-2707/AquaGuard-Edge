@@ -1,0 +1,102 @@
+{
+  "status": "COMPLETE",
+  "messages": 600,
+  "matched": 600,
+  "missing": [],
+  "stats": {
+    "publish_to_send_begin": {
+      "n": 600,
+      "p50_ms": 0.4104999825358391,
+      "p95_ms": 0.6376000819727778,
+      "max_ms": 1.106700045056641,
+      "negative_values": 0
+    },
+    "publish_to_queue_begin": {
+      "n": 600,
+      "p50_ms": 0.09290000889450312,
+      "p95_ms": 0.13990001752972603,
+      "max_ms": 0.40440005250275135,
+      "negative_values": 0
+    },
+    "queue_to_send_begin": {
+      "n": 600,
+      "p50_ms": 0.3177500911988318,
+      "p95_ms": 0.4996000789105892,
+      "max_ms": 0.9339000098407269,
+      "negative_values": 0
+    },
+    "send_call": {
+      "n": 600,
+      "p50_ms": 0.11670001549646258,
+      "p95_ms": 0.20780006889253855,
+      "max_ms": 0.5878000520169735,
+      "negative_values": 0
+    },
+    "send_return_to_first_recv": {
+      "n": 600,
+      "p50_ms": 0.2738499897532165,
+      "p95_ms": 0.49249990843236446,
+      "max_ms": 0.8735000155866146,
+      "negative_values": 0
+    },
+    "recv_assembly": {
+      "n": 600,
+      "p50_ms": 0.03285001730546355,
+      "p95_ms": 0.056299963034689426,
+      "max_ms": 0.19679998513311148,
+      "negative_values": 0
+    },
+    "recv_to_dispatch": {
+      "n": 600,
+      "p50_ms": 0.12250000145286322,
+      "p95_ms": 0.1970999874174595,
+      "max_ms": 0.44299999717622995,
+      "negative_values": 0
+    },
+    "dispatch_to_callback": {
+      "n": 600,
+      "p50_ms": 0.028799986466765404,
+      "p95_ms": 0.04499999340623617,
+      "max_ms": 0.1993000041693449,
+      "negative_values": 0
+    },
+    "publish_to_callback": {
+      "n": 600,
+      "p50_ms": 0.9953000117093325,
+      "p95_ms": 1.5159000176936388,
+      "max_ms": 2.15999991632998,
+      "negative_values": 0
+    },
+    "callback_duration": {
+      "n": 600,
+      "p50_ms": 0.10070001007989049,
+      "p95_ms": 0.17300003673881292,
+      "max_ms": 0.5053000058978796,
+      "negative_values": 0
+    },
+    "send_return_to_broker_in": {
+      "n": 600,
+      "p50_ms": 0.08089991752058268,
+      "p95_ms": 0.186449964530766,
+      "max_ms": 0.35624997690320015,
+      "negative_values": 8
+    },
+    "broker_in_to_out": {
+      "n": 600,
+      "p50_ms": 0.028800044674426317,
+      "p95_ms": 0.04229997284710407,
+      "max_ms": 0.0996000599116087,
+      "negative_values": 0
+    },
+    "broker_out_to_first_recv": {
+      "n": 600,
+      "p50_ms": 0.1624500728212297,
+      "p95_ms": 0.2933500800281763,
+      "max_ms": 0.7567499997094274,
+      "negative_values": 0
+    }
+  },
+  "outliers_over_10ms": [],
+  "scope": "same-host endpoints; send-return-to-first-recv is broker + OS + receiving-thread scheduling, not pure network or broker time",
+  "injections": []
+}
